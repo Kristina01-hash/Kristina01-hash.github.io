@@ -43,7 +43,8 @@
       <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/01122026_telepathy_brainchips_curioshumanmind.html"> Telepathy, Brain Chips and the Curious Human Mind 🧠
 </a>
       <span class="badge new">NEW: December 1st Edition</span>
-      <p class="excerpt"> A thoughtful blog about whether humanity is finally on the verge of achieving direct brain-to-machine communication or not. 
+      <p class="excerpt"> This is a thoughtful blog about whether humanity is finally on the verge of achieving direct brain-to-machine communication. 
+
     <li>
       <span class="post-icon" aria-hidden="true">🎪</span>
       <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/27112026_space-botany.html"> Gardening While Falling: The Science of Space Botany
