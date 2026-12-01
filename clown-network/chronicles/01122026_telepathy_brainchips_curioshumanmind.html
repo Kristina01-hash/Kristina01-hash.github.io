@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telepathy, Brain Chips and the Curious Human Mind</title>
+<meta name="description" content="A curious mathematician explores brain-computer interfaces, eye tracking, inner speech, telepathy and Neuralink.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Telepathy, Brain Chips and the Curious Human Mind">
+<meta property="og:description" content="A curious mathematician explores brain-computer interfaces, eye tracking, inner speech, telepathy and Neuralink.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%A0%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#fbfaf7;--fg:#222430;--muted:#60646f;--card:#fff;--line:#dedbd2;--accent:#5b3fc4;--soft:#eeeafc}
+@media(prefers-color-scheme:dark){:root{--bg:#14151b;--fg:#e8e7ee;--muted:#a5a7b4;--card:#1d1f28;--line:#343744;--accent:#b4a0ff;--soft:#27233d}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:1.08rem/1.75 Georgia,"Times New Roman",serif;text-align:justify;overflow-wrap:break-word}
+main,header,footer{max-width:720px;margin:auto;padding:0 20px}
+header{padding-top:56px}h1,h2,h3,nav,table,.cards,.flow,.meta,figcaption{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:.2em 0}h2{font-size:1.55rem;line-height:1.3;margin:2.4em 0 .7em;padding-top:1em;border-top:1px solid var(--line)}h3{font-size:1.15rem;margin-top:1.8em}
+.meta,figcaption{color:var(--muted);font-size:.88rem}a{color:var(--accent)}
+nav{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 18px;margin:28px 0;font-size:.95rem}summary{cursor:pointer;font-weight:600}
+blockquote{margin:1.5em 0;padding:12px 18px;border-left:4px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.5}th,td{border:1px solid var(--line);padding:9px 11px;text-align:justify;vertical-align:top}th{background:var(--soft)}
+.cards{list-style:none;padding:0;counter-reset:s;display:grid;gap:12px}.cards li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}.cards b,.cards span{display:block}
+.numbered li::before{counter-increment:s;content:"Step " counter(s);color:var(--accent);font-size:.8rem;font-weight:700}
+.flow{text-align:center;font-size:.9rem;line-height:2.8}.flow span{background:var(--soft);padding:7px 11px;border-radius:20px;white-space:nowrap}.flow i{color:var(--accent)}
+@media(max-width:480px){.flow span{white-space:normal}}
+figure{margin:1.5em 0}svg{width:100%;min-width:560px;height:auto}svg text{fill:var(--fg);font:15px system-ui,sans-serif}.nerve{stroke:var(--accent);stroke-width:7;fill:none;stroke-linecap:round}.soma{fill:var(--soft);stroke:var(--accent);stroke-width:4}.nucleus{fill:var(--accent)}.myelin{fill:#e8b64c;stroke:var(--bg);stroke-width:2}.lead{stroke:var(--muted);stroke-width:1}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;padding-bottom:48px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><p class="meta"><time datetime="2026-12-01">1 December 2026</time> · Science and curiosity</p><h1>Telepathy, Brain Chips and the Curious Human Mind 🧠</h1><nav aria-label="Contents"><details><summary>Contents</summary><ol><li><a href="#abstract">Abstract</a></li><li><a href="#what-is-bci">So, what on earth is a Brain-Computer Interface?</a></li><li><a href="#introduction">Part 1: A little introduction</a></li><li><a href="#monkey-brain">A little detour: the human brain is quite something!</a></li><li><a href="#key-terms">A few terms worth keeping in mind</a></li><li><a href="#bci">Part A: Are we already controlling technology with our bodies?</a></li><li><a href="#apple">Part B: But wait… aren’t we doing something similar with Apple devices?</a></li><li><a href="#availability">Part C: Does everyone have access to Apple Eye Tracking?</a></li><li><a href="#how-to">Part D: How do we actually use Eye Tracking?</a></li><li><a href="#brain-chip">How does a brain chip actually read brain signals?</a></li><li><a href="#reading-thoughts">But what if brain chips can already read our thoughts?</a></li><li><a href="#crispr">From CRISPR to brain chips: are we unlocking the human brain?</a></li><li><a href="#neuron">Human neuron structure 🧠</a></li><li><a href="#telepathy">Telepathy: can two brains communicate without speaking?</a></li><li><a href="#neuralink">Neuralink</a></li><li><a href="#sources">Sources and further reading</a></li></ol></details></nav></header>
+<main><article>
+<p>Here I am, chatting about the future of brain-to-machine communication—thoughts zipping straight from your brain to a computer—whilst my iPhone’s 5G logo plays hide-and-seek like a magician at a national show! 😂</p>
+<p>Anyway, I tested the 5G signal of XL and its sister company on my iPhone again, this time while trying to open a government website for job vacancies. Guess what? In my experience, the 5G label was just that: a label. The page crawled and never finished loading, and the loading wheel simply kept spinning. I then tried a different provider, a state-owned company (BUMN), and the same website opened quickly, even though it only showed 4G. At least that 4G label felt more honest! I had also changed my iPhone’s language and region to Indonesia, in case that mattered, and it made no difference on the XL connection.</p>
+<p>To be fair, this is one person’s test, on one IOS phone (iPhone used for testing XL and its sister) and one Android phone (Vivo for testing BUMN telco's provider), in one place (the city of Pematangsiantar) and at one particular time. Coverage, network congestion and the government website’s own servers can all play a part, so please read it as a personal observation rather than a lab measurement. Still, when one provider fails to open a page that another opens quickly, it is reasonable to ask what that 5G label really means in daily use. Constructive feedback isn’t a cyberattack; it’s just awareness, and I hope providers treat it that way. 🙂</p>
+<section id="abstract"><h2>Abstract</h2>
+<p>Thanks again, Meta, for those brilliant feed suggestions! I’ve just come across Elon Musk’s Neuralink project, which is recruiting participants for its brain-chip trials. Absolutely fascinating!</p>
+<p>The concept of telepathy is truly astonishing, isn’t it? Imagine communicating with someone without speaking at all. No phone calls, no typing and no awkward voice messages — just brain to brain! Surely, that would be remarkable. It is impressive, in my view 😎</p>
+<p>I’ve actually forgotten the exact scientific term for this sort of thing, but what I’m imagining is essentially the ability to connect two people remotely through their brain activity. Hmm… is that a little like teleporting information from one place to another, rather than physically teleporting ourselves? 😂</p>
+<p>Humans have always been fascinated by the possibility of travelling across different dimensions of time and space. But perhaps we’re approaching something equally extraordinary: a new way of connecting the human brain with computers, and potentially with other people, through technology.</p>
+</section>
+<section id="what-is-bci"><h2>So, what on earth is a Brain-Computer Interface?</h2>
+<p>I remember hearing this term a few years ago. I am fairly certain it belongs to neuroscience, or at least a closely related scientific field. Interestingly, this also brings back an amusing memory of a Chinese professor of Japanese nationality who interviewed me for a postdoctoral position at a research institution sometime in 2022 or 2023. He was a neuroscientist and, for some reason, casually mentioned during the interview that he had a wife and would have a lot with her — even though I hadn’t asked! Professionalism is vanishing from the table 🤣 According to my ability to search for information in a very detailed way before speaking to the person, both online and offline, he was an MIT graduate.</p>
+<p>Anyway, that’s a story for another day!</p>
+<p>Let’s have a look at this fascinating area, even though it’s a complete departure from my own research! Ultimately, a curious mind rarely sticks to just one path. Sometimes, a bit of boredom is all it takes to spark an interest in ten completely unrelated subjects! 😂 Just a heads-up, though: you’ll need to take responsibility for any risks linked to the material here 😂</p>
+<p>As for that postdoctoral position, I turned down the offer after the first interview. Funny how life works, though. Perhaps one day I’ll find myself writing something about neuroscience after all. Coincidences are curious things, and sometimes time and the universe seem to have their own rather lovely way of connecting the dots.</p>
+<p>Scary? Hmm… not really! I’m more curious than frightened. So, let’s have a proper look and dig a little deeper together!</p>
+</section>
+<section id="introduction"><h2>Part 1: A little introduction</h2>
+<p>Well, this technology certainly feels futuristic! Perhaps the underlying scientific ideas aren’t entirely new, but what we’re seeing today is an impressive development of technologies that researchers have been working on for years.</p>
+<p>I suspect not everyone fully appreciates what this actually means. Take Stephen Hawking, for instance: throughout much of his life, assistive technologies (including, in later years, a sensor that picked up movements of a cheek muscle) enabled him to communicate despite his severe physical limitations.</p>
+<p>Now imagine another technology on your mobile phone, if you are an iPhone user (I am uncertain whether Android users have this on their phones): the Eye Tracking feature Apple announced in May 2024. On a compatible iPhone or iPad, your eyes can do what your finger does when you touch the screen. I have also tried a similar eye-control feature on my own self-bought MSI PC, and found it works too. It is equipped with AI and certain advanced elements I do not fully understand. I bought it simply because I wanted to own one 😂</p>
+<p>It is astonishing! Just imagine the scientific ingenuity behind making that possible! I have no idea how they achieve it, but when I tried it in 2024, it worked! It impressed me greatly and leaves me with so many unanswered questions 😂</p>
+<p>It also makes me think about the enormous differences in technological development between countries. Some nations are pushing the boundaries of science, engineering and innovation, whilst others are still struggling to develop their own capabilities and often depend heavily on technologies developed elsewhere.</p>
+<p>Sometimes, the gap feels so enormous that you almost wonder whether the less technologically advanced side would even realise what was happening if something extraordinary occurred! 😂</p>
+<p>I’m not trying to make this a competition between nations, of course. I’m simply highlighting how differently societies develop their technological capabilities. And perhaps that’s one reason why innovations like Neuralink are so fascinating: they remind us just how far human intelligence and scientific research can take us.</p>
+<p>But before we go any further, let’s make one thing clear: I’m not a neuroscientist, nor am I pretending to be one. I’m simply a curious mathematician who occasionally gets bored and starts exploring subjects far beyond her usual research territory! 🤣</p>
+<p>So, take this as a journey of curiosity rather than a scientific lecture. We’ll learn as we go.</p>
+</section>
+<section id="monkey-brain"><h2>A little detour: the human brain is quite something!</h2>
+<p>Whilst putting this piece together, I came across another amusing way of looking at human behaviour through the idea of the monkey brain.</p>
+<p>Isn’t it interesting how some people seem to operate almost entirely on impulse?</p>
+<p>Take those drivers who insist on honking their horns on completely empty roads. What’s the emergency, exactly? Are they trying to communicate with the universe? 🤣</p>
+<p>And when the traffic finally comes to a standstill, I can only imagine how much louder those horns become! As if making more noise could magically clear the road.</p>
+<p>Then there are people who make mistakes but somehow manage to blame everyone else. Perhaps a little self-awareness would be a useful upgrade for them!</p>
+<p>Anyway, let’s not get too distracted. We should probably leave the monkey-brain discussion behind and return to our main subject. 😂</p>
+<p>But here’s the interesting connection: all these behaviours bring us back to the brain itself. How does the brain process information? How do we make decisions? How do electrical signals in the brain relate to our thoughts, movements and communication? And, more importantly, could technology eventually allow us to interact with computers simply by using our brain activity?</p>
+<p>Now we’re getting somewhere!</p>
+<p>As far as I understand, one of the main goals of Neuralink’s technology is to help people with severe paralysis regain some independence by allowing them to control digital devices through brain signals.</p>
+<p>Reflect on that briefly. Even individuals unable to physically move their hands might control a computer cursor, type messages or interact with digital technology through their thoughts, assisted by a brain-computer interface. I observed one genuinely impressive accessibility example available to many iPhone users: eye tracking. At that time, I tried the feature on my iPhone 13 whilst in Italy. Availability can depend on your setup, so please check yours.</p>
+<p>Isn’t that extraordinary? Of course, there’s much more to understand, and we’ll explore the science step by step. Perhaps by the end of this little adventure, we’ll have a better understanding of how the human brain communicates with machines — and whether some things we associate with science fiction might one day become part of everyday life.</p>
+<p>For now, let’s keep our minds open, our curiosity switched on and our monkey brains under control! 🤣</p>
+</section>
+<section id="key-terms"><h2>A few terms worth keeping in mind</h2>
+<ol class="cards"><li><b>Brain-Computer Interface (BCI)</b><span>A system that translates brain activity into commands that can control an external device, such as a computer.</span></li><li><b>Telepathy</b><span>The idea of communicating thoughts directly from one mind to another without conventional communication. Current BCI technology is not equivalent to natural telepathy.</span></li><li><b>Neuralink</b><span>Founded in 2016, Neuralink is developing implantable BCI technology, including systems intended to help people with paralysis interact with digital devices.</span></li></ol>
+</section>
+<section id="bci"><h2>Part A: Are we already controlling technology with our bodies?</h2>
+<p>Now, let’s get to the actual science!</p>
+<p>A <strong>Brain-Computer Interface</strong>, or BCI, is essentially a system that allows the brain to communicate with an external device. In simpler terms, it translates certain brain signals into commands that a computer can understand.</p>
+<p>Imagine wanting to move a cursor, select a button, type a message or even control a robotic arm, but being unable to move your hands. A BCI could potentially help someone accomplish these tasks by detecting and interpreting patterns of brain activity.</p>
+<p>Sounds rather futuristic, doesn’t it? But this isn’t merely a science-fiction concept any more.</p>
+<p>Some BCI systems use sensors placed outside the head, whilst others involve electrodes implanted in or around the brain. They differ in how they detect signals, how precise they are and what tasks they can perform.</p>
+<p>For example, implanted BCIs such as those being developed by Neuralink aim to interpret neural signals so that people with severe paralysis can control digital interfaces. The idea isn’t to read every thought floating around in someone’s head, nor to download someone’s consciousness into a computer. We’re talking about interpreting specific neural activity associated with intended actions, under particular conditions.</p>
+<p>So, no, we haven’t quite reached the stage where I can think about ordering a cup of coffee and have it magically appear on my desk! Although, honestly, I’d welcome that invention. 😂</p>
+</section>
+<section id="apple"><h2>Part B: But wait… aren’t we doing something similar with Apple devices?</h2>
+<p>This is where things get particularly interesting!</p>
+<p>Some of you may have already encountered Apple’s <strong>Eye Tracking</strong> feature on certain iPhone and iPad models. Apple introduced it as an accessibility feature that lets users navigate with their eyes, without touching the screen: moving around, focusing on a button, selecting an icon, scrolling or even typing. For people with limited mobility, this can be a genuinely useful way to interact with technology.</p>
+<p>And yes, it sounds a little like controlling a computer with your mind, doesn’t it? But here’s where we need to distinguish between two technologies.</p>
+<blockquote>Eye Tracking is <strong>not</strong> the same as a Brain-Computer Interface.</blockquote>
+<p><strong>Eye Tracking</strong> generally uses a camera and software to estimate where your eyes are looking, then lets you use your gaze as an input. A <strong>BCI</strong> detects and interprets signals associated with brain activity, recorded by sensors outside the head or electrodes implanted in the brain.</p>
+<p>One uses your gaze as an input. The other uses brain activity. They’re not the same technology, but both offer alternative ways for humans to interact with machines.</p>
+<p>And this is precisely why I find the subject so fascinating. Technology doesn’t always require us to invent an entirely new way of doing things. Sometimes, it simply gives us a new way to use something we already possess. We’ve used our hands to interact with computers for decades. But what if someone can’t use their hands? What if they can still move their eyes? And what if they cannot reliably move their eyes, but their brain activity can still be detected and interpreted?</p>
+<p>That’s where different accessibility technologies become incredibly important.</p>
+</section>
+<section id="availability"><h2>Part C: Does everyone have access to Apple Eye Tracking?</h2>
+<p>If Apple sells its products across so many countries, does everyone with an eligible iPhone or iPad get Eye Tracking? Apple presents it as an accessibility feature tied to compatible devices, rather than one exclusive to particular countries. However, owning an Apple product doesn’t automatically mean you can use it.</p>
+<p><strong>First, the device must be compatible.</strong> At the time of writing, this includes:</p>
+<ul>
+<li>iPhone 12 and later, as well as iPhone SE (3rd generation)</li>
+<li>iPad (10th generation and A16)</li>
+<li>iPad mini (6th generation and A17 Pro)</li>
+<li>iPad Air (4th generation and later)</li>
+<li>Certain iPad Pro models (11-inch 3rd generation and later; 12.9-inch 5th generation and later; 13-inch M4 and later)</li>
+</ul>
+<p>The list can change with new devices and software updates, so check <a href="https://support.apple.com/es-lamr/guide/ipad/aside/ipad94b399bf/ipados" rel="noopener">Apple’s official list</a> before trying it.</p>
+<p><strong>Second, the device needs the appropriate software</strong> (the feature arrived with iOS 18 and iPadOS 18).</p>
+<p><strong>Third, you don’t need a separate eye-tracking accessory.</strong> The built-in feature uses the front-facing camera and on-device machine learning. Apple also states that the data used to set up and control it stays on the device and isn’t shared with Apple.</p>
+<p>So, whether you live in Indonesia, the UK, Singapore, Australia or elsewhere, the key question is whether your device and software support the feature. Regional differences can still matter for other Apple features, services, languages and regulations.</p>
+</section>
+<section id="how-to"><h2>Part D: How do we actually use Eye Tracking?</h2>
+<ol>
+<li>Go to <strong>Settings → Accessibility → Eye Tracking</strong> and switch it on.</li>
+<li>Follow the on-screen instructions to calibrate it.</li>
+<li>Use your gaze to navigate. With <strong>Dwell Control</strong>, holding your gaze on an item for a set duration triggers an action, such as selecting a button or typing.</li>
+</ol>
+<p>Think about it: a feature that might seem small to some people could represent a significant improvement in independence for someone who struggles to use their hands.</p>
+<p>Sometimes, we underestimate accessibility because we assume everyone interacts with technology in the same way. But technology is most meaningful when it adapts to people, rather than expecting people to adapt to it.</p>
+<p>And perhaps this is one of the most interesting aspects of BCI research, too. It’s not necessarily about making humans superhuman. In many cases, it’s about restoring capabilities, expanding independence and enabling people to communicate in ways that were previously difficult or impossible.</p>
+<h3>A quick scientific comparison</h3>
+<div class="scroll"><table><thead><tr><th>Technology</th><th>What it detects</th><th>How it works</th></tr></thead><tbody><tr><td>Apple Eye Tracking</td><td>Eye position and gaze</td><td>Camera-based tracking</td></tr><tr><td>Non-invasive BCI</td><td>Brain signals</td><td>Sensors, often placed on the scalp</td></tr><tr><td>Implanted BCI</td><td>Neural signals</td><td>Electrodes implanted in or near neural tissue</td></tr></tbody></table></div>
+</section>
+<section id="brain-chip"><h2>How does a brain chip actually read brain signals?</h2>
+<p>How on earth can a tiny implanted device detect what someone intends to do? Does it somehow listen to our thoughts? Is it secretly translating our inner monologue? Or does it simply know that we’re about to move our hand before we actually do so?</p>
+<p>Hmm… let’s not give the chip too much credit just yet! 😂</p>
+<h3>First, let’s understand our neurons</h3>
+<p>Our brain contains billions of nerve cells called <strong>neurons</strong>. They communicate through electrical and chemical signals, forming networks that allow us to process information, perceive the world, remember things, make decisions and control movement.</p>
+<p>Whenever we decide to move our hand, our brain activates networks of neurons involved in planning and executing that movement. The signals travel through pathways involving the brain, spinal cord and peripheral nerves, eventually helping muscles contract. That’s the simplified version, of course; the actual process involves multiple brain regions, interconnected networks and feedback from the body.</p>
+<p>But here’s the interesting bit: even when a person cannot move their limbs because of paralysis, some of the brain activity associated with the intention to move may still be present.</p>
+<blockquote>The intention to move may remain, even when the physical movement is no longer possible.</blockquote>
+<p>This is one of the principles behind certain brain-computer interfaces. The technology attempts to capture patterns of neural activity associated with intended movements, then translate them into commands an external device can execute.</p>
+<h3>So, how does the chip detect these signals?</h3>
+<p>Imagine a tiny electronic device with electrodes that record electrical activity from neurons in particular areas of the brain. In some implanted systems, electrodes sit in regions associated with movement, such as the <strong>motor cortex</strong>, which plays an important role in planning and controlling voluntary movements.</p>
+<p>When a person thinks about moving their hand, certain neural populations become active in patterns associated with that intended movement. The electrodes detect tiny voltage changes from nearby activity, and these signals are amplified, digitised and processed.</p>
+<p>No, the chip doesn’t necessarily recognise the thought as we consciously experience it. It detects patterns that an algorithm can learn to associate with particular intended actions. Think of it as learning a new language: the brain produces patterns, and the computer learns how to interpret them usefully.</p>
+<h3>From brain signals to computer commands</h3>
+<ol class="cards numbered"><li><b>Signal acquisition</b><span>Electrodes record electrical activity in the targeted brain region.</span></li><li><b>Signal decoding</b><span>Algorithms analyse the signals and estimate the movement or action the user intends.</span></li><li><b>Device control</b><span>Decoded signals become commands that move a cursor, control a robotic arm or operate another compatible device.</span></li></ol>
+<p>Imagine a person with paralysis who wants to move a cursor to the right. They imagine moving their hand or the cursor that way. The BCI records the associated neural activity, a decoding algorithm estimates the intended direction, and the computer moves the cursor. The person watches it move and adjusts their intention to guide it towards a target.</p>
+<p class="flow"><span>Brain activity</span> <i>→</i> <span>Signal processing</span> <i>→</i> <span>Decoded intention</span> <i>→</i> <span>Computer action</span> <i>→</i> <span>Feedback</span></p>
+<p>This is where mathematics, engineering, computer science and neuroscience come together! As a mathematician, I find it particularly interesting. We’re not simply dealing with a collection of electrical signals; we’re extracting meaningful information from noisy, complex and potentially changing data. Now, that sounds like a rather familiar mathematical challenge, doesn’t it? 😂</p>
+<h3>Does the brain chip actually read our thoughts?</h3>
+<p>Before anyone starts worrying that a chip can read every secret thought, let’s put things into perspective. Current motor-oriented BCIs are generally designed and trained for specific tasks. Depending on the system, they may decode intended cursor movements, particular movements, speech-related signals or other targeted functions.</p>
+<p>That doesn’t mean they can freely access someone’s memories, read private conversations inside their head or understand every thought. Capabilities depend on the electrodes, the brain region, signal quality, algorithms, training and the task the system was designed for.</p>
+<p>So, no, we’re not quite at the stage where a chip can discover that you secretly dislike your boss just because you thought about it! 🤣 At least, that’s not what these motor-control systems are designed to do.</p>
+<h3>What happens after the chip is implanted?</h3>
+<p>It isn’t necessarily plug-and-play. After implantation, the system may need calibration and training. The user learns to generate patterns the decoder can interpret reliably, whilst the software may be adjusted to improve performance. It isn’t simply a machine learning about the human brain; the brain may also learn to work with the machine. It’s a collaboration between biological and computational learning.</p>
+<h3>Is this the beginning of telepathy?</h3>
+<p>A BCI can provide a new communication pathway between the brain and a computer. If the computer then sends information to another person or device, it could travel without the sender typing or speaking. But that isn’t direct mind-to-mind communication.</p>
+<p>For genuine brain-to-brain communication, you would need one system to transmit information derived from brain activity and another to deliver or translate it for the recipient. The chip doesn’t magically transfer consciousness. Still, the ability to use neural signals to control external devices, potentially restoring communication and independence, is remarkable enough!</p>
+<p>So, perhaps we’re not teleporting our minds across dimensions just yet. But we’re certainly learning how to build new bridges between the human brain and the digital world. Now, that’s a bridge worth crossing. 🧠</p>
+</section>
+<section id="reading-thoughts"><h2>But what if brain chips can already read our thoughts?</h2>
+<p>Here’s where I become a little more sceptical — or perhaps simply more curious!</p>
+<p>In my opinion, there is a possibility that BCIs may eventually decode much more than the specific movements or speech patterns they are currently designed to recognise. Perhaps some early possibilities are already being explored in laboratories, although the public may not fully appreciate what has actually been demonstrated.</p>
+<p>Think about it. If an implanted chip records neural activity directly, and machine-learning algorithms process it, how far could this go? These algorithms can identify patterns in complex datasets that would be extremely difficult for humans to detect. Neural activity is also a form of data, albeit an extraordinarily complicated one.</p>
+<p>Could the system eventually decode more complex thoughts? Could it interpret internal speech that a person hasn’t verbalised? Could it identify patterns associated with intentions, emotions or memories?</p>
+<p>I’m not saying all these capabilities exist, nor that an implanted chip can freely read every thought. That would be an enormous leap beyond current evidence. But the question deserves serious consideration.</p>
+<p>In fact, researchers have already demonstrated experimental systems capable of decoding certain forms of imagined speech. A <a href="https://www.ninds.nih.gov/news-events/news/press-releases/decoding-inner-speech-brain-signals" rel="noopener">Stanford-led study published in <em>Cell</em> in August 2025</a> decoded some inner speech in people with speech impairments, and also tested safeguards, such as a mental “password”, to stop private thoughts being decoded unintentionally. This doesn’t mean machines can read our minds without restriction, but it suggests the boundary between spoken and some internal speech may be more technologically accessible than we once imagined.</p>
+<p>And that, to me, is both fascinating and slightly unsettling.</p>
+<p>The real question isn’t simply whether technology can decode neural signals. It’s how much information those signals could reveal as hardware, algorithms and scientific understanding improve. We may eventually need to reconsider what <strong>mental privacy</strong> means in a world where neural data can be recorded, analysed and potentially interpreted.</p>
+<p>Hmm… perhaps the future isn’t about teleporting our thoughts after all. Perhaps it’s about making our thoughts increasingly accessible to machines. Now, that is something worth thinking about! 😂</p>
+</section>
+<section id="crispr"><h2>From CRISPR to brain chips: are we unlocking the human brain?</h2>
+<p>This also reminds me of <em>A Crack in Creation</em> by Jennifer A. Doudna and Samuel H. Sternberg, which explores CRISPR and the extraordinary possibilities of gene editing. Reading about CRISPR made me think about how far humans might eventually go in understanding and manipulating biological systems.</p>
+<p>Of course, gene editing and BCIs are fundamentally different. CRISPR operates on genetic material, whereas BCIs record and interpret neural activity. I’m not suggesting one leads to the other; I’m interested in the broader direction of scientific development.</p>
+<p>We can manipulate genetic sequences, observe cellular processes, develop artificial intelligence and build devices that interact directly with the nervous system. So I don’t regard increasingly sophisticated brain chips as an absurd science-fiction scenario. Could advances in machine learning, neuroscience, neural engineering and computational modelling help us interpret aspects of cognition currently beyond our reach? I think these are legitimate questions.</p>
+<p>Perhaps the real challenge isn’t whether such technology is imaginable, but how far evidence, engineering and ethical boundaries will allow us to go. And if machines can one day decode increasingly complex aspects of cognition, we’d better think seriously about neural privacy, consent, ownership of brain data and the consequences.</p>
+<p>After all, the human brain isn’t just another computer. It’s part of what makes us who we are.</p>
+<p>Hmm… perhaps I’m wandering too far into the future again! 😂 But that’s what makes science interesting. A book about gene editing can lead you to brain chips, machine learning, consciousness and a whole series of questions you never intended to ask. That’s the beauty of curiosity: one idea opens the door to another.</p>
+</section>
+<section id="neuron"><h2>Human neuron structure 🧠</h2>
+<p>Here is a simplified illustration of a typical neuron, the fundamental communication cell of the nervous system.</p>
+<figure><div class="scroll"><svg viewBox="0 0 700 300" role="img" aria-label="Diagram of a neuron showing dendrites, cell body, nucleus, axon, myelin sheath, nodes of Ranvier and axon terminals"><g class="nerve"><path d="M130 155L60 95M88 119L82 70M130 155L38 160M75 158L40 190M130 155L65 230M92 205L95 250M135 140L130 65M130 92L160 60"/><path d="M180 155H600M590 155L650 100M590 155L665 155M590 155L650 215"/></g><circle cx="140" cy="155" r="50" class="soma"/><circle cx="140" cy="155" r="18" class="nucleus"/><rect x="270" y="138" width="64" height="34" rx="17" class="myelin"/><rect x="344" y="138" width="64" height="34" rx="17" class="myelin"/><rect x="418" y="138" width="64" height="34" rx="17" class="myelin"/><rect x="492" y="138" width="64" height="34" rx="17" class="myelin"/><circle cx="650" cy="100" r="9" class="soma"/><circle cx="665" cy="155" r="9" class="soma"/><circle cx="650" cy="215" r="9" class="soma"/><line x1="20" y1="36" x2="60" y2="92" class="lead"/><text x="20" y="30">Dendrites</text><line x1="185" y1="66" x2="170" y2="118" class="lead"/><text x="185" y="60">Cell body (soma)</text><line x1="150" y1="265" x2="140" y2="168" class="lead"/><text x="150" y="278">Nucleus</text><line x1="255" y1="225" x2="244" y2="158" class="lead"/><text x="255" y="238">Axon</text><line x1="350" y1="86" x2="376" y2="136" class="lead"/><text x="350" y="80">Myelin sheath</text><line x1="390" y1="250" x2="413" y2="160" class="lead"/><text x="390" y="263">Node of Ranvier</text><line x1="570" y1="56" x2="645" y2="92" class="lead"/><text x="570" y="50">Axon terminals</text><text x="290" y="290" class="dir">Signal direction →</text></svg></div><figcaption>Simplified neuron, not to scale. Swipe sideways on small screens.</figcaption></figure>
+<div class="scroll"><table><thead><tr><th>Structure</th><th>Function</th></tr></thead><tbody><tr><td>Dendrites</td><td>Receive signals from other neurons</td></tr><tr><td>Cell body (soma)</td><td>Integrates incoming signals and maintains the cell</td></tr><tr><td>Nucleus</td><td>Contains genetic material and helps regulate cellular functions</td></tr><tr><td>Axon</td><td>Conducts electrical signals away from the cell body</td></tr><tr><td>Myelin sheath</td><td>Insulates portions of the axon and helps signals travel more efficiently</td></tr><tr><td>Nodes of Ranvier</td><td>Gaps between myelin segments that enable saltatory conduction</td></tr><tr><td>Axon terminals</td><td>Release neurotransmitters to communicate with other cells</td></tr><tr><td>Synapse</td><td>The junction where a neuron communicates with another cell</td></tr></tbody></table></div>
+<h3>How a neuron communicates</h3>
+<ol>
+<li><strong>Reception:</strong> dendrites receive input from other neurons.</li>
+<li><strong>Integration:</strong> the cell body and axon initial segment integrate incoming signals and determine whether an action potential is generated.</li>
+<li><strong>Transmission:</strong> the electrical impulse (action potential) travels along the axon.</li>
+<li><strong>Communication:</strong> at the terminals, the signal triggers the release of neurotransmitters across the synapse.</li>
+</ol>
+<h3>Why this matters for brain chips</h3>
+<ul>
+<li><strong>Neurons generate electrical activity</strong> associated with the brain’s processing of information.</li>
+<li><strong>Electrodes can record neural signals</strong> from neural populations or individual neurons, depending on design and location.</li>
+<li><strong>Algorithms interpret patterns</strong> associated with intended movement or other specific tasks.</li>
+<li><strong>Decoded signals become commands</strong> that control a computer, cursor or other device.</li>
+</ul>
+<p>The neuron is biological; the chip is technological. The BCI acts as a bridge between the two.</p>
+</section>
+<section id="telepathy"><h2>Telepathy: can two brains communicate without speaking?</h2>
+<p>We’ve explored neurons, brain chips, signal decoding and inner speech. So what would it actually take for two people to communicate brain-to-brain without speaking, typing or touching anything?</p>
+<p>Telepathy! The word that started this whole rabbit hole. We’ve all met it in films, novels, supernatural stories or our own imagination.</p>
+<p>Imagine sitting in a room, thinking about something, and another person somehow receiving it. No WhatsApp messages. No typing. No awkward voice notes that begin with “Hi, so basically…” and last seven minutes. Just thoughts travelling from one brain to another. Wonderful, or potentially terrifying, depending on how much privacy you value! 😂</p>
+<h3>Telepathy versus brain-to-brain interfaces</h3>
+<p><strong>Telepathy</strong>, in its traditional sense, is the transfer of information directly between minds without a conventional channel. There is no established scientific evidence that humans can naturally do this.</p>
+<p>However, researchers have explored <strong>brain-to-brain interfaces (BBIs)</strong>, which use technology as an intermediary. One person’s brain activity is recorded and interpreted by a computer; the decoded information is transmitted to another system, which delivers a signal to the recipient through stimulation or a sensory pathway.</p>
+<p class="flow"><span>Brain A signal recording</span> <i>→</i> <span>Computer decoding</span> <i>→</i> <span>Information transmission</span> <i>→</i> <span>Brain B stimulation or sensory input</span></p>
+<h3>Have scientists actually tried this?</h3>
+<p>Yes, although these systems remain extremely limited. Some experiments have recorded a sender’s brain activity using <strong>electroencephalography (EEG)</strong>, passed the information through a computer, and stimulated a receiver using <strong>transcranial magnetic stimulation (TMS)</strong>. Examples include <a href="https://doi.org/10.1371/journal.pone.0105225" rel="noopener">Grau and colleagues (2014)</a> and the three-person <a href="https://doi.org/10.1038/s41598-019-41895-7" rel="noopener">BrainNet experiment (2019)</a>. Participants could transmit simple binary information or task-related signals.</p>
+<p>But let’s not get carried away just yet! 😂 This is not transferring someone’s entire thought, memory, personality or consciousness. These experiments use carefully designed tasks, predefined signals, specialised equipment and very limited information transfer. Nevertheless, they are an intriguing proof of concept.</p>
+<h3>What if these interfaces became more sophisticated?</h3>
+<p>Could people communicate without conventional speech? Could someone with severe communication difficulties transmit more complex information? Could two people interact through neural decoding, AI and neural stimulation?</p>
+<p>The challenges remain substantial. We still need to understand how neural representations differ between individuals, how information could be encoded and delivered meaningfully, how reliable such systems could become and how the brain would interpret incoming information.</p>
+<p>After all, the human brain isn’t a USB port. We can’t plug two brains into a cable, transfer a folder called <em>My Thoughts</em> and expect everything to work! 🤣 Neural activity is complex, individual and dependent on context, so communication between brains may require substantial decoding, encoding, training and adaptation.</p>
+<h3>Could AI become the translator between two brains?</h3>
+<p>Imagine a BCI recording neural activity, an AI interpreting it, and another system encoding the result for a receiving interface. Rather than passing raw electrical signals from one brain to another, AI would act as an intermediary. This would be a technological communication system rather than supernatural telepathy.</p>
+<p>However, decoding meaning and delivering it into another brain are two very different challenges. Progress in one doesn’t automatically solve the other, and we shouldn’t assume powerful AI alone will overcome biological and engineering limits.</p>
+<h3>Would this change the way humans communicate?</h3>
+<p>For people who cannot speak or reliably use conventional devices, neural interfaces may offer new pathways. For others, entirely new forms of interaction remain much more speculative.</p>
+<p>Serious questions follow. Who owns the information decoded from our brains? Could neural data reveal things a person never intended to share? How should consent work? Could someone be pressured into using an interface? What if neural data are hacked, misused or misread? Neural privacy and informed consent matter already.</p>
+<p>We’re discussing the relationship between cognition, technology, privacy, autonomy and the future of communication itself. Hmm… perhaps I should stop before I accidentally write an entire book about the human brain! 😂</p>
+<p>Perhaps we won’t achieve magical telepathy. Perhaps we’ll build technological bridges between brains instead. Science doesn’t always make the impossible happen as we imagined it; sometimes it finds an entirely different way to approach the question.</p>
+</section>
+<section id="neuralink"><h2>Neuralink</h2>
+<h3>What exactly is Neuralink?</h3>
+<p>Neuralink, founded by Elon Musk and colleagues in 2016, is a neurotechnology company developing implantable BCIs. In its current clinical work, its primary objective is to help people with severe neurological impairments interact with digital devices using neural signals.</p>
+<p>Its implant, the <strong>N1</strong>, records electrical activity through flexible, extremely thin electrode threads inserted into targeted brain regions. The implant sits within the skull and is designed to be wireless, rechargeable and fully implanted, sending neural data to software that interprets it as commands.</p>
+<h3>How does it work?</h3>
+<ol>
+<li><strong>Implantation:</strong> a neurosurgical procedure places the implant and inserts the threads into a targeted region, such as the motor cortex.</li>
+<li><strong>Recording:</strong> the electrodes detect neural activity that can carry information about intended movements.</li>
+<li><strong>Signal processing:</strong> signals are processed and transmitted wirelessly to software.</li>
+<li><strong>Decoding:</strong> the software learns to associate patterns with intended actions.</li>
+<li><strong>Computer control:</strong> decoded information becomes cursor movement, clicks or other supported actions.</li>
+</ol>
+<p>It’s not magic. It’s recording, decoding, calibration and feedback working together.</p>
+<h3>“Telepathy”: is the name a little ambitious?</h3>
+<p>Neuralink uses <strong>Telepathy</strong> as the name of its device-control technology for people with paralysis. And yes, the name is rather dramatic! 😂</p>
+<p>According to the company’s description, a participant learns to control a cursor by imagining hand movements, which the system translates into mouse-like actions. Participants may use it for writing and sending messages, browsing, watching videos, coding, playing games and creating digital art. Some have explored experimental applications with other devices, which are not necessarily available to everyone.</p>
+<p>So we’re not talking about transmitting entire thoughts between people. Perhaps the branding is a little theatrical, but the engineering is genuinely interesting.</p>
+<h3>Why use a surgical robot?</h3>
+<p>The threads are so fine that inserting them requires considerable precision. Neuralink developed the <strong>R1</strong> robot to place them in selected regions whilst avoiding blood vessels as much as possible. Location matters because different brain regions perform different functions. The robot handles implantation; it isn’t the computer that interprets neural signals.</p>
+<h3>Is Neuralink already reading people’s thoughts?</h3>
+<p>Its device-control applications are designed to decode activity associated with intended actions, particularly movement. That is very different from unrestricted access to thoughts. Recording from particular locations, with decoders calibrated for specific tasks, doesn’t make every memory, emotion or private thought accessible.</p>
+<p>Neural decoding is evolving, though, so it’s reasonable to ask how these technologies might develop, whilst separating today’s capabilities from future possibilities.</p>
+<h3>Who is Neuralink helping?</h3>
+<p>Its clinical programmes focus mainly on people with severe neurological impairments, including paralysis and certain conditions affecting communication or movement. Imagine being able to write to family, chat with friends, study, work remotely or enjoy entertainment without depending entirely on someone else to operate a device. These are not trivial benefits.</p>
+<p>That’s why we shouldn’t dismiss the technology simply because of the company’s association with Elon Musk or its futuristic marketing. The challenges are substantial, and the applications deserve careful evaluation.</p>
+<h3>What are the risks?</h3>
+<p>Implanting a device in the brain is not like buying a new smartphone. Potential risks include surgical complications, infection, bleeding, tissue injury, device malfunction, electrode performance and long-term stability, as well as possible revision or removal surgery.</p>
+<p>There are ethical and technological questions too. What happens if the device malfunctions? How is neural data protected, and who controls it? Could it be vulnerable to cyberattacks? What if the manufacturer changes its software, support or policies? These should be addressed before neurotechnology becomes widely available.</p>
+<p>Neuralink’s devices remain <strong>investigational</strong>; trial participants are not ordinary consumers buying a commercial product.</p>
+<h3>Where is Neuralink heading?</h3>
+<blockquote><strong>Update:</strong> on 25 November 2026, Neuralink said it had received FDA approval to launch <a href="https://thenextweb.com/news/neuralink-fda-approval-link-pivotal-study-als" rel="noopener">LINK, a pivotal trial in people with ALS</a>, and cited more than 30 participants to date. This allows the study to run; it does not approve the implant for general sale.</blockquote>
+<p>Beyond cursor control, the company is studying speech restoration (its VOICE trial) and developing a vision-restoration device called Blindsight. These involve different decoding challenges, and their development, availability and evidence vary. Whether any of this extends to broader human enhancement remains an open question.</p>
+<p>Perhaps one day we’ll have more seamless interaction between brains and digital technology. Perhaps we’ll also find that biological complexity imposes limits harder to overcome than we imagine. Either way, we’re at an early stage.</p>
+<p>And that’s precisely why I find this fascinating. We’re witnessing an attempt to build a bridge between neural activity and computation — imperfect, experimental and medically complex, but a remarkable meeting of neuroscience, mathematics, engineering, computer science and medicine.</p>
+<p>Who knows? Technologies developed to help people regain lost capabilities may eventually teach us something profound about the brain and cognition. But for now, let’s keep our feet on the ground, our brains curious and our scientific claims reasonably calibrated. 😂</p>
+</section>
+<section id="sources"><h2>Sources and further reading</h2>
+<ul>
+<li><a href="https://support.apple.com/es-lamr/guide/ipad/aside/ipad94b399bf/ipados" rel="noopener">Apple: models that support Eye Tracking (iPad guide, Spanish)</a></li>
+<li><a href="https://www.ninds.nih.gov/news-events/news/press-releases/decoding-inner-speech-brain-signals" rel="noopener">NIH/NINDS: Decoding inner speech from brain signals</a></li>
+<li><a href="https://doi.org/10.1371/journal.pone.0105225" rel="noopener">Grau et al. (2014), PLOS ONE: brain-to-brain communication</a></li>
+<li><a href="https://doi.org/10.1038/s41598-019-41895-7" rel="noopener">Jiang et al. (2019), Scientific Reports: BrainNet</a></li>
+<li><a href="https://thenextweb.com/news/neuralink-fda-approval-link-pivotal-study-als" rel="noopener">The Next Web: FDA approval for Neuralink’s LINK study</a></li>
+</ul>
+</section>
+</article></main>
+<footer><p><strong>A note on how this was made:</strong> the content in this blog post was generated with AI agents. I am the human who manages the prompt. In case you didn’t know, let me humbly educate you: nothing happens without human direction. 😉</p><p>This is a journey of curiosity, not medical or scientific advice.</p></footer>
+</body>
+</html>
