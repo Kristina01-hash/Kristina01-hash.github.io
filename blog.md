@@ -37,7 +37,14 @@
 
 <section class="recent-posts callout" aria-labelledby="recent-posts-title">
   <h2 id="recent-posts-title">Most Recent Posts</h2>
-  <ol>
+  <ol> 
+    <li>
+      <span class="post-icon" aria-hidden="true">🎪</span>
+      <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/04122026_Five_Flavours_of_Rock_A_Beginners_Guide.html"> Five Flavours of Rock
+</a>
+      <span class="badge new">NEW: December 4th Edition</span>
+      <p class="excerpt"> Alternative rock, alternative metal, ska punk, electronic rock and nu metal: five genres, five personalities, and one wonderfully noisy family.
+
     <li>
       <span class="post-icon" aria-hidden="true">🎪</span>
       <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/01122026_telepathy_brainchips_curioshumanmind.html"> Telepathy, Brain Chips and the Curious Human Mind 🧠
@@ -52,19 +59,7 @@
       <span class="badge new">NEW: November 27th Edition</span>
       <p class="excerpt"> How do you grow a chili pepper when water won't pour and "down" has gone missing? You may will find the answer here. I'm a mathematician who got a bit bored and wanted to try something new. Please join in on the fun, at your own risk! 😉
     <li>
-      <span class="post-icon" aria-hidden="true">🎪</span>
-      <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/17112026_Choosing_c_in_Multiview_Kmeans.html"> Choosing the number of clusters in multi-view K-means
-</a>
-      <span class="badge new">NEW: November 17th Edition</span>
-      <p class="excerpt"> It's pretty common to figure out the best number of clusters in single-view data. Even so, using data from several sources can be a big challenge. The proposed algorithm is a refinement of four existing multi-view clustering (MVC) algorithms, integrating existing cluster validity indices (CVIs) as an embedded unification stage to determine the optimal number of clusters in multi-view data.
-    <li>
-      <span class="post-icon" aria-hidden="true">🎪</span>
-      <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/November_2026_Nonnegative_Matrix_Factorization_Part_II.html"> Part II Of Nonnegative Matrix Factorization
-</a>
-      <span class="badge new">NEW: November Edition</span>
-      <p class="excerpt"> A mathematical perspective: from the least-squares objective to the multiplicative update rules, with a proof that the error never goes up and a demo you can run in the page.
-    <li>
-      <span class="post-icon" aria-hidden="true">🎪</span>
+            <span class="post-icon" aria-hidden="true">🎪</span>
       <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/November2026_NMF_Maths.html"> Nonnegative Matrix Factorization
 </a>
       <span class="badge new">NEW: November Edition</span>
