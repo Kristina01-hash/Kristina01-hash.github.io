@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Five Flavours of Rock: A Beginner’s Guide</title>
+<meta name="description" content="Alternative rock, alternative metal, ska punk, electronic rock and nu metal explained: how each sounds, where it came from, and which song to start with.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#faf8f5; --surface:#fff; --surface2:#f2eee8; --text:#1f1d24; --muted:#5d5968; --line:#e2dcd2;
+  --accent:#d9381e; --hero1:#ffe3d6; --hero2:#faf8f5;
+  --c1:#2f6fdb; --c2:#7a3fd1; --c3:#e08a00; --c4:#0f9d94; --c5:#d9381e;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#101116; --surface:#191a22; --surface2:#21222c; --text:#f2f0f4; --muted:#b8b5c3; --line:#343440;
+    --accent:#ff6a55; --hero1:#4a2030; --hero2:#101116;
+    --c1:#6ea0ff; --c2:#b38cff; --c3:#ffb347; --c4:#4fd6cb; --c5:#ff6a55;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101116; --surface:#191a22; --surface2:#21222c; --text:#f2f0f4; --muted:#b8b5c3; --line:#343440;
+  --accent:#ff6a55; --hero1:#4a2030; --hero2:#101116;
+  --c1:#6ea0ff; --c2:#b38cff; --c3:#ffb347; --c4:#4fd6cb; --c5:#ff6a55;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 16px)}
+body{margin:0;background:var(--bg);color:var(--text);text-align:justify;font:17px/1.75 var(--sans);-webkit-font-smoothing:antialiased}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:var(--accent);z-index:20}
+header{padding:76px 20px 56px;text-align:center;background:radial-gradient(ellipse at top,var(--hero1),var(--hero2) 70%);border-bottom:1px solid var(--line)}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:600;color:var(--accent)}
+h1{font-family:var(--serif);font-weight:800;max-width:820px;margin:18px auto 0;font-size:clamp(2.3rem,7vw,4.1rem);line-height:1.08;letter-spacing:-.02em}
+.dek{max-width:640px;margin:20px auto 0;color:var(--muted);font-size:1.12rem}
+.meta{margin-top:22px;font-size:.85rem;color:var(--muted)}
+main{width:min(740px,92%);margin:0 auto 80px}
+.lede{font-family:var(--serif);font-size:1.28rem;line-height:1.65;margin:44px 0 24px}
+.lede::first-letter{float:left;font-size:3.6rem;line-height:.9;padding:6px 10px 0 0;font-weight:800;color:var(--accent)}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}
+nav.toc a{padding:7px 14px;border:1px solid var(--line);border-radius:99px;font-size:.85rem;font-weight:500;color:var(--text);text-decoration:none;background:var(--surface);transition:.15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+h2{font-family:var(--serif);font-size:clamp(1.6rem,4vw,2rem);line-height:1.2;margin:64px 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 24px}
+.genre{--c:var(--c1);margin:28px 0;padding:30px 28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:16px}
+.genre:nth-of-type(2){--c:var(--c2)} .genre:nth-of-type(3){--c:var(--c3)} .genre:nth-of-type(4){--c:var(--c4)} .genre:nth-of-type(5){--c:var(--c5)}
+.num{font:600 .78rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.genre h2{margin:6px 0 4px;font-size:clamp(1.55rem,4vw,1.95rem)}
+.tag{font-family:var(--serif);font-style:italic;color:var(--c);font-size:1.12rem;margin:0 0 16px}
+.era{display:inline-block;margin:0 0 16px;padding:4px 12px;border-radius:99px;background:var(--surface2);color:var(--muted);font-size:.82rem}
+.era b{color:var(--text)}
+.genre p{margin:12px 0}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:22px 0;padding:18px 20px;background:var(--surface2);border-radius:12px;font-size:.95rem}
+dt{font-weight:600;color:var(--c)} dd{margin:0}
+.start{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;padding:12px 0 0;border-top:1px dashed var(--line);font-size:.95rem}
+.start span{font-weight:600;color:var(--c);text-transform:uppercase;letter-spacing:.08em;font-size:.75rem}
+.imagine{margin:18px 0 0;padding:14px 18px;border-left:3px solid var(--c);background:var(--surface2);border-radius:0 10px 10px 0;font-family:var(--serif);font-style:italic}
+.scroll{overflow-x:auto;margin:24px 0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--surface2);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+td:first-child{font-weight:600;white-space:nowrap}
+.blend{list-style:none;padding:0;display:grid;gap:10px}
+.blend li{padding:14px 18px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.blend b{display:block}
+.blend span{color:var(--muted);font-size:.93rem}
+.trick{margin:26px 0;padding:22px 24px;border-radius:14px;background:var(--accent);color:#fff}
+.trick b{display:block;font-family:var(--serif);font-size:1.2rem;margin-bottom:4px}
+.trick p{margin:0}
+.timeline{list-style:none;padding:0;margin:26px 0}
+.timeline li{position:relative;padding:0 0 22px 28px;border-left:2px solid var(--line);margin-left:6px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+.timeline b{display:block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.takeaways{margin:60px 0 0;padding:26px 28px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.takeaways h2{margin:0 0 10px;font-size:1.4rem}
+.takeaways ul{margin:0;padding-left:20px}
+.takeaways li{margin:8px 0}
+footer{text-align:center;color:var(--muted);border-top:1px solid var(--line);padding:32px 16px;font-size:.9rem}
+@media (max-width:560px){
+  body{font-size:16px}
+  .genre{padding:24px 20px}
+  dl{grid-template-columns:1fr;gap:2px}
+  dd{margin-bottom:10px}
+}
+@media print{#bar,nav.toc{display:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header>
+  <div class="eyebrow">A little music rabbit hole</div>
+  <h1>Five Flavours of Rock</h1>
+  <p class="dek">Alternative rock, alternative metal, ska punk, electronic rock and nu metal: five genres, five personalities, and one wonderfully noisy family.</p>
+  <div class="meta">A beginner’s guide · 7 min read</div>
+</header>
+
+<main>
+  <p class="lede">I was bored one afternoon and felt like discovering something new, so I wandered into the world of rock genres. At first they all blur together: the same instruments, the same attitude. Listen closely, though, and each one has its own personality.</p>
+  <p>Think of this as a tasting menu. For each flavour you’ll get the vibe, the sound, a few bands to know, and one song to press play on first.</p>
+
+  <nav class="toc" aria-label="Jump to a genre">
+    <a href="#alternative-rock">Alt-Rock</a>
+    <a href="#alternative-metal">Alt-Metal</a>
+    <a href="#ska-punk">Ska Punk</a>
+    <a href="#electronic-rock">Electronic Rock</a>
+    <a href="#nu-metal">Nu Metal</a>
+    <a href="#comparison">Cheat sheet</a>
+  </nav>
+
+  <section class="genre" id="alternative-rock">
+    <div class="num">Flavour 01</div>
+    <h2>Alternative Rock</h2>
+    <p class="tag">The rebellious, emotional, artsy rock.</p>
+    <span class="era"><b>Roots:</b> late 1970s–early 1980s · mainstream breakthrough in the early 1990s</span>
+    <p>Alternative rock is rock that deliberately doesn’t feel too polished or mainstream. Expect catchy melodies, interesting guitar tones, emotional lyrics and a slightly off-centre outlook. It grew out of punk, post-punk and the underground scene, then exploded in the early 1990s during the grunge boom, when the “alternative” suddenly became the mainstream.</p>
+    <dl>
+      <dt>Sound</dt><dd>Guitar-driven and melodic, swinging between noisy and mellow.</dd>
+      <dt>Mood</dt><dd>Emotional, cool, introspective, rebellious.</dd>
+      <dt>Bands</dt><dd>Radiohead, The Smashing Pumpkins, Nirvana, The Killers.</dd>
+    </dl>
+    <div class="start"><span>Start with</span> Nirvana, “Smells Like Teen Spirit”</div>
+    <div class="imagine">Imagine cool, slightly angsty, artsy guitar music.</div>
+  </section>
+
+  <section class="genre" id="alternative-metal">
+    <div class="num">Flavour 02</div>
+    <h2>Alternative Metal</h2>
+    <p class="tag">The heavy, experimental, dark rock.</p>
+    <span class="era"><b>Roots:</b> mid-to-late 1980s · wider popularity in the 1990s</span>
+    <p>Alternative metal takes the weight of metal and refuses to play by metal’s rulebook. It can be atmospheric, groovy, weird, emotional or aggressive, borrowing from alternative rock, punk, funk and industrial music. The unifying thread is curiosity: these bands are as interested in texture and mood as in raw power.</p>
+    <dl>
+      <dt>Sound</dt><dd>Heavy distorted guitars, thick riffs, intense vocals.</dd>
+      <dt>Mood</dt><dd>Dark, powerful, intense, sometimes hypnotic.</dd>
+      <dt>Bands</dt><dd>Tool, Deftones, A Perfect Circle, System of a Down.</dd>
+    </dl>
+    <div class="start"><span>Start with</span> Deftones, “My Own Summer (Shove It)”</div>
+    <div class="imagine">Imagine heavy rock that feels mysterious, intense and unconventional.</div>
+  </section>
+
+  <section class="genre" id="ska-punk">
+    <div class="num">Flavour 03</div>
+    <h2>Ska Punk</h2>
+    <p class="tag">The bouncy, playful, chaotic party rock.</p>
+    <span class="era"><b>Roots:</b> late 1970s–early 1980s (British 2 Tone) · boom in the American scene of the 1990s</span>
+    <p>Ska punk fuses punk rock with ska, a Jamaican style built on reggae-flavoured rhythms and a distinctive offbeat. Trumpets, trombones and saxophones usually join in, giving the music its unmistakable bounce. The result is punk energy with the brakes off and a grin on its face.</p>
+    <dl>
+      <dt>Sound</dt><dd>Fast punk guitars, offbeat rhythms, horns, energetic drums.</dd>
+      <dt>Mood</dt><dd>Fun, chaotic, playful, high-energy.</dd>
+      <dt>Bands</dt><dd>Sublime, Less Than Jake, Reel Big Fish, The Mighty Mighty Bosstones.</dd>
+    </dl>
+    <div class="start"><span>Start with</span> Reel Big Fish, “Sell Out”</div>
+    <div class="imagine">Imagine punk rock that makes you want to jump, dance and be a little silly.</div>
+  </section>
+
+  <section class="genre" id="electronic-rock">
+    <div class="num">Flavour 04</div>
+    <h2>Electronic Rock</h2>
+    <p class="tag">The futuristic, synth-powered rock.</p>
+    <span class="era"><b>Roots:</b> late 1970s · grew through the 1980s alongside new wave, synth-rock and industrial</span>
+    <p>Electronic rock marries rock instruments to synthesizers, drum machines, samples and digital effects. Depending on the recipe, it can sound danceable, cinematic, futuristic or gritty and industrial. It’s the genre where a guitar and a laptop share the stage.</p>
+    <dl>
+      <dt>Sound</dt><dd>Synths, electronic beats, guitars, heavy use of effects.</dd>
+      <dt>Mood</dt><dd>Futuristic, dramatic, energetic, sometimes dancey.</dd>
+      <dt>Bands</dt><dd>Muse, Nine Inch Nails, The Prodigy, Celldweller.</dd>
+    </dl>
+    <div class="start"><span>Start with</span> Muse, “Supermassive Black Hole”</div>
+    <div class="imagine">Imagine rock with a digital, futuristic, club-ready edge.</div>
+  </section>
+
+  <section class="genre" id="nu-metal">
+    <div class="num">Flavour 05</div>
+    <h2>Nu Metal</h2>
+    <p class="tag">The groovy, angry, rap-influenced heavy rock.</p>
+    <span class="era"><b>Roots:</b> mid-to-late 1990s · peak popularity around 1999–2003</span>
+    <p>Nu metal (or “new metal”) pairs metal guitars with hip-hop rhythms, rhythmic or spoken vocals, odd grooves and sometimes DJs and samples. Korn’s self-titled 1994 debut is often cited as an early landmark. Where classic metal leans on speed and technicality, nu metal leans on groove and raw emotion.</p>
+    <dl>
+      <dt>Sound</dt><dd>Chunky riffs, rhythmic vocals, groove-heavy drums, sometimes rap.</dd>
+      <dt>Mood</dt><dd>Frustrated, aggressive, energetic, raw.</dd>
+      <dt>Bands</dt><dd>Linkin Park, Korn, Limp Bizkit, Slipknot.</dd>
+    </dl>
+    <div class="start"><span>Start with</span> Linkin Park, “In the End”</div>
+    <div class="imagine">Imagine heavy music that makes you want to headbang, stomp and let the frustration out.</div>
+  </section>
+
+  <section id="comparison">
+    <h2>The easiest way to tell them apart</h2>
+    <p class="sub">If you only remember one thing from each genre, make it this.</p>
+    <div class="scroll" tabindex="0">
+      <table>
+        <thead><tr><th>Genre</th><th>The defining thing</th><th>What it feels like</th></tr></thead>
+        <tbody>
+          <tr><td>Alternative Rock</td><td>Melodies and unconventional guitar rock</td><td>Cool, emotional, rebellious</td></tr>
+          <tr><td>Alternative Metal</td><td>Heavy riffs and experimentation</td><td>Dark, intense, powerful</td></tr>
+          <tr><td>Ska Punk</td><td>Bouncy offbeat rhythm, often horns</td><td>Fun, jumpy, chaotic</td></tr>
+          <tr><td>Electronic Rock</td><td>Synths, electronic beats and effects</td><td>Futuristic, danceable, dramatic</td></tr>
+          <tr><td>Nu Metal</td><td>Heavy grooves, rhythmic vocals, hip-hop influence</td><td>Angry, groovy, energetic</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="genre-blending">
+    <h2>What if a band fits more than one genre?</h2>
+    <p class="sub">That’s completely normal. Genres are signposts, not strict boxes: bands experiment, borrow from each other and make sounds that refuse a single label.</p>
+    <ul class="blend">
+      <li><b>Linkin Park</b><span>Nu metal + alternative rock + electronic rock</span></li>
+      <li><b>Deftones</b><span>Alternative metal + shoegaze influences</span></li>
+      <li><b>Muse</b><span>Alternative rock + electronic rock + progressive rock</span></li>
+      <li><b>System of a Down</b><span>Alternative metal with nu metal elements, though they’re quite unique</span></li>
+      <li><b>Sublime</b><span>Ska punk + reggae + alternative rock</span></li>
+    </ul>
+    <div class="trick">
+      <b>One simple trick</b>
+      <p>Don’t just ask whether a song has distorted guitars. Listen to the rhythm, the vocal style, the groove and the overall mood. Those usually reveal more about a genre than the guitar does.</p>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <h2>A quick chronological timeline</h2>
+    <ol class="timeline">
+      <li><b>Late 1970s–early 1980s</b>Alternative rock begins forming its identity out of punk and post-punk.</li>
+      <li><b>Late 1970s–early 1980s</b>Ska punk emerges, with the British 2 Tone movement mixing ska and punk energy.</li>
+      <li><b>Late 1970s–1980s</b>Electronic rock develops and expands with new wave, synth-rock and industrial.</li>
+      <li><b>Mid-to-late 1980s</b>Alternative metal takes shape.</li>
+      <li><b>Mid-to-late 1990s</b>Nu metal arrives as a recognizable genre.</li>
+    </ol>
+    <p>Alternative rock was one of the broad foundations for several of these styles. Alternative metal borrowed its experimental attitude but made the sound heavier, and nu metal developed partly from the alternative metal scene. Ska punk took punk’s attitude and added ska rhythms, while electronic rock kept rock’s structure and brought in electronic sounds and technology.</p>
+    <p>Picture a family tree: alternative rock is a branch that helped several others grow, although ska punk and electronic rock also have roots of their own.</p>
+  </section>
+
+  <aside class="takeaways">
+    <h2>The short version</h2>
+    <ul>
+      <li><b>Alt-rock</b> is about melody and mood, <b>alt-metal</b> about heaviness and experimentation.</li>
+      <li><b>Ska punk</b> is the bouncy one, <b>electronic rock</b> the futuristic one, <b>nu metal</b> the groovy, angry one.</li>
+      <li>Judge a song by its rhythm, vocals and mood, not just its guitar tone.</li>
+      <li>Most great bands blur the lines, so follow what sounds good to you.</li>
+    </ul>
+  </aside>
+</main>
+
+<footer>Made for curious ears, bored afternoons, and the joy of discovering new music. 🎶</footer>
+
+<script>
+(function(){
+  var bar=document.getElementById('bar');
+  function update(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('resize',update);
+  update();
+})();
+</script>
+</body>
+</html>
