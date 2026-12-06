@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yes, Mars Has Four Seasons: A Beginner’s Guide to the Red Planet’s Weather</title>
+<meta name="description" content="Mars has spring, summer, autumn and winter just like Earth, but its seasons are longer, colder and far more extreme.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --ink:#1b2430; --muted:#566273; --line:#d5dce4; --accent:#2c5b8c;
+  --spring:#5f9b7a; --summer:#d9922e; --autumn:#b4572f; --winter:#4f7fb0;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Archivo","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#10151c;--surface:#171e27;--ink:#e6ebf1;--muted:#9aa7b7;--line:#2a3441;--accent:#7fb0e3;
+  --spring:#78b896;--summer:#e8a84a;--autumn:#d27a52;--winter:#76a5d6;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:1.125rem;line-height:1.75;
+  padding-top:env(safe-area-inset-top,0px);text-align:justify;padding-bottom:env(safe-area-inset-bottom,0px)}
+.bar{display:flex;height:8px}
+.bar span{flex:1}
+.bar .s1{background:var(--spring)}.bar .s2{background:var(--summer)}.bar .s3{background:var(--autumn)}.bar .s4{background:var(--winter)}
+header,main,footer{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header{padding-top:3.5rem;padding-bottom:1.5rem}
+h1{font-family:var(--sans);text-align:center;font-weight:800;font-size:clamp(2rem,6vw,3rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 1rem}
+.dek{font-size:1.3rem;line-height:1.5;color:var(--muted);margin:0 0 1.25rem}
+.meta{font-family:var(--sans);font-size:.9rem;color:var(--muted)}
+h2{font-family:var(--sans);font-weight:700;font-size:1.6rem;line-height:1.25;margin:3rem 0 .75rem;letter-spacing:-.01em}
+h3{font-family:var(--sans);font-weight:700;font-size:1.15rem;margin:0 0 .5rem}
+p{margin:0 0 1.25rem}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.callout{background:var(--surface);border-left:4px solid var(--accent);padding:1rem 1.25rem;margin:1.75rem 0;border-radius:0 6px 6px 0}
+.callout p{margin:0}
+.season{background:var(--surface);border-top:5px solid var(--c);padding:1.25rem 1.25rem .5rem;margin:1.5rem 0;border-radius:0 0 6px 6px}
+.season ul{padding-left:1.2rem;margin:0 0 1rem}
+.season li{margin-bottom:.4rem}
+.season .tag{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:-.25rem 0 .75rem}
+.spring{--c:var(--spring)}.summer{--c:var(--summer)}.autumn{--c:var(--autumn)}.winter{--c:var(--winter)}
+.table-wrap{overflow-x:auto;margin:1.5rem 0}
+table{border-collapse:collapse;width:100%;min-width:30rem;font-family:var(--sans);font-size:.95rem;background:var(--surface)}
+th,td{text-align:left;padding:.65rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--ink)}
+caption{caption-side:bottom;text-align:left;font-size:.85rem;color:var(--muted);padding-top:.5rem}
+footer{padding-top:2rem;padding-bottom:4rem;font-family:var(--sans);font-size:.9rem;color:var(--muted);border-top:1px solid var(--line);margin-top:3rem}
+footer, main{max-width:42rem}
+@media (max-width:480px){body{font-size:1.05rem}}
+@media print{.bar{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="bar" aria-hidden="true"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
+
+<header>
+  <h1>Yes, Mars Has Four Seasons</h1>
+  <p class="dek">I used to picture Mars as a fiery planet, basically the universe's giant barbecue grill. Turns out, reality is much colder, longer, and far more fascinating than I expected. Just a quick disclaimer: no space agency officially sponsors this blog, and I'm certainly not a NASA scientist. I'm simply a curious human with an internet connection and too much free time. So, if you're willing to risk a little brain activity, come explore with me! Oh, and AI helped write this blog too, because apparently even my curiosity needs a co-worker. </p>
+  <div class="meta">Science explained simply · About a 7-minute read</div>
+</header>
+
+<main>
+  <p>For most of my life I believed one thing about Mars: it was hot. It is called the red planet, and in my mind that meant fire, heat and something like an erupting mountain. I carried that picture through nine years of school and all the way to a PhD. My geography teacher described it the same way, and the textbooks I used never mentioned seasons on Mars at all.</p>
+
+  <p>Then I learned that Mars has spring, summer, autumn and winter, just like Earth. It was a small discovery, but it changed how I think about the universe. It reminded me how much is still waiting to surprise us. If you are new to this topic, welcome. If you already know it well, I hope the details below still add something.</p>
+
+  <h2>Why does Mars have seasons?</h2>
+  <p>Seasons come from tilt. A planet’s axis leans relative to its path around the Sun, so each hemisphere takes turns pointing toward the Sun and away from it. Earth’s axis is tilted about 23.4 degrees. Mars is tilted about 25.2 degrees, which is remarkably close, so Mars has seasons in much the same way we do.</p>
+
+  <div class="callout"><p><strong>The key difference is length.</strong> One Martian year lasts about 687 Earth days, so each season stretches across several Earth months, roughly four to seven depending on the season.</p></div>
+
+  <p>Like Earth, Mars has two hemispheres with opposite seasons. When it is summer in the north, it is winter in the south, and the reverse.</p>
+
+  <h2>A quick tour through the Martian year</h2>
+
+  <section class="season spring">
+    <h3>Spring: the thaw</h3>
+    <p class="tag">Sunlight returns, ice turns to gas</p>
+    <ul>
+      <li>Seasonal carbon dioxide ice changes straight from solid to gas, a process called sublimation, and the polar caps shrink.</li>
+      <li>Gas can build up under the ice and burst out, carrying dark dust with it. This leaves fan-shaped patterns on the ground that scientists study to learn about the climate.</li>
+      <li>Daytime temperatures in warmer regions can rise above 0°C, but nights stay very cold.</li>
+    </ul>
+    <p>Earth’s spring brings flowers. Mars has no plants, so its spring brings melting ice, shifting landscapes and dust.</p>
+  </section>
+
+  <section class="season summer">
+    <h3>Summer: the warmest season</h3>
+    <p class="tag">Still cold by Earth standards</p>
+    <ul>
+      <li>Near the equator, daytime temperatures can reach around 20°C, yet nights drop far below freezing. The thin atmosphere cannot hold heat.</li>
+      <li>Southern summers are hotter and shorter than northern ones. Mars follows an elliptical orbit and is closest to the Sun during southern summer.</li>
+      <li>Dust storms can grow enormous, sometimes covering much of the planet.</li>
+    </ul>
+    <p>Even in the warmest places, you would still need a protective suit to survive.</p>
+  </section>
+
+  <section class="season autumn">
+    <h3>Autumn: the slow cooling</h3>
+    <p class="tag">The planet prepares for winter</p>
+    <ul>
+      <li>Temperatures fall as sunlight weakens, and frost begins to form in colder regions.</li>
+      <li>Dust storms can still sweep across large areas.</li>
+      <li>Polar regions start collecting carbon dioxide ice again.</li>
+    </ul>
+    <p>There are no trees or colourful leaves. Martian autumn brings frost, dust and falling temperatures instead. One lovely detail: sunsets on Mars look bluish around the Sun.</p>
+  </section>
+
+  <section class="season winter">
+    <h3>Winter: the deep freeze</h3>
+    <p class="tag">Dry-ice snow and seasonal ice caps</p>
+    <ul>
+      <li>Temperatures can fall below −100°C, and polar regions get even colder.</li>
+      <li>Mars has two kinds of snow: water-ice snow like Earth’s, and carbon dioxide “dry-ice” snow.</li>
+      <li>So much carbon dioxide freezes out of the air that atmospheric pressure drops.</li>
+    </ul>
+    <p>Imagine watching snow fall on another planet. It really happens there.</p>
+  </section>
+
+  <h2>Earth and Mars side by side</h2>
+  <div class="table-wrap">
+    <table>
+      <caption>Approximate values. Mars’ average surface temperature is about −60°C.</caption>
+      <thead><tr><th scope="col">Feature</th><th scope="col">Earth</th><th scope="col">Mars</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Year length</th><td>365 days</td><td>687 Earth days</td></tr>
+        <tr><th scope="row">Axial tilt</th><td>23.4°</td><td>25.2°</td></tr>
+        <tr><th scope="row">Coldest winter temperatures</th><td>Varies by location</td><td>Below −100°C</td></tr>
+        <tr><th scope="row">Snow</th><td>Water ice</td><td>Water ice and CO₂ ice</td></tr>
+        <tr><th scope="row">Atmosphere</th><td>Thick</td><td>Very thin</td></tr>
+        <tr><th scope="row">Length of a day</th><td>24 hours</td><td>About 24 hours 39 minutes</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>So why can’t we live there yet?</h2>
+  <p>Having familiar seasons does not make Mars friendly. Scientists have found evidence of ancient rivers, lakes and conditions that may once have supported microbial life, but today the planet is hard on humans for several reasons.</p>
+  <ul>
+    <li><strong>Cold.</strong> The average is around −60°C, and winter is far worse.</li>
+    <li><strong>Thin air.</strong> The atmosphere is about 95% carbon dioxide, with surface pressure below 1% of Earth’s at sea level.</li>
+    <li><strong>Little oxygen.</strong> NASA’s MOXIE experiment has shown that oxygen can be made from Martian carbon dioxide, which is a promising first step.</li>
+    <li><strong>Radiation.</strong> Mars has no global magnetic field and little atmosphere to shield visitors from cosmic and solar radiation.</li>
+    <li><strong>Water.</strong> There is plenty of ice, but no stable liquid water on the surface today.</li>
+    <li><strong>Dust storms.</strong> They block sunlight from solar panels, coat equipment and can be harmful to breathe.</li>
+    <li><strong>Low gravity.</strong> Mars has about 38% of Earth’s gravity (3.71 m/s² versus 9.81 m/s²). The long-term effects on muscles and bones are still not fully understood.</li>
+  </ul>
+  <p>Future explorers would need sealed, heated habitats, oxygen production, water extraction, radiation shelter, greenhouses and reliable power. None of this is routine yet, but scientists keep working on it.</p>
+
+  <h2>What I took away</h2>
+  <p>Learning that Mars has seasons made me feel like a toddler who has just found something wonderful: excited, and full of new questions. It also showed me how an old assumption can sit unchallenged for decades simply because nobody questioned it.</p>
+  <p>Mars is a reminder that our own planet is special. We should keep exploring other worlds, and we should take good care of this one too.</p>
+
+  <div class="callout"><p><strong>A question to leave you with:</strong> if humans could build a safe home on Mars, would you move there, or would you stay on Earth?</p></div>
+</main>
+
+<footer>
+  <p>Further reading: <a href="https://www.sciencetimes.com/articles/62774/20261020/does-mars-have-seasons-like-earth-how-red-planet-experiences-spring-summer-fall-winter.htm" rel="noopener">Science Times: Does Mars have seasons like Earth?</a>. Figures in this post are rounded and drawn from NASA Science and related public sources.</p>
+</footer>
+</body>
+</html>
