@@ -40,6 +40,13 @@
   <ol> 
     <li>
       <span class="post-icon" aria-hidden="true">🎪</span>
+      <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/06122026_mars_seasons.html"> Yes, Mars Has Four Seasons
+</a>
+      <span class="badge new">NEW: December 6th Edition</span>
+      <p class="excerpt"> I spent years picturing Mars as a world of fire. The real story is colder, longer and far more interesting.
+
+    <li>
+      <span class="post-icon" aria-hidden="true">🎪</span>
       <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/04122026_Five_Flavours_of_Rock_A_Beginners_Guide.html"> Five Flavours of Rock
 </a>
       <span class="badge new">NEW: December 4th Edition</span>
