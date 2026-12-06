@@ -43,7 +43,7 @@
       <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/06122026_mars_seasons.html"> Yes, Mars Has Four Seasons
 </a>
       <span class="badge new">NEW: December 6th Edition</span>
-      <p class="excerpt"> I spent years picturing Mars as a world of fire. The real story is colder, longer and far more interesting.
+      <p class="excerpt"> I used to picture Mars as a fiery planet, basically the universe's giant barbecue grill. Turns out, reality is much colder, longer, and far more fascinating than I expected. Just a quick disclaimer: no space agency officially sponsors this blog, and I'm certainly not a NASA scientist. I'm simply a curious human with an internet connection and too much free time. So, if you're willing to risk a little brain activity, come explore with me! Oh, and AI helped write this blog too, because apparently even my curiosity needs a co-worker.
 
     <li>
       <span class="post-icon" aria-hidden="true">🎪</span>
