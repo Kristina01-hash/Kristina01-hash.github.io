@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Lending in Southeast Asia: Who Is Banked, Who Is Not, and Who Is Watching?</title>
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --text: #22262b;
+    --muted: #5d6670;
+    --accent: #1f5f7a;
+    --accent-soft: #e6f0f4;
+    --warn: #8a5a00;
+    --warn-soft: #fbf1dc;
+    --line: #dcdfe3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    text-align:justify;
+    font-size: 18px;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 740px; margin: 0 auto; padding: 48px 20px 80px; }
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 24px; margin-bottom: 32px; }
+  .kicker { font-family: system-ui, sans-serif; text-transform: uppercase; letter-spacing: .08em; font-size: 13px; color: var(--accent); margin: 0 0 8px; }
+  h1 { font-size: 2.1rem; line-height: 1.25; margin: 0 0 12px; text-align:center;}
+  .subtitle { font-size: 1.15rem; color: var(--muted); margin: 0 0 16px; }
+  .byline { font-family: system-ui, sans-serif; font-size: 14px; color: var(--muted); }
+  h2 { font-size: 1.5rem; margin: 2.4em 0 .5em; color: var(--accent); line-height: 1.3; }
+  h3 { font-size: 1.15rem; margin: 1.6em 0 .3em; }
+  p { margin: 0 0 1.1em; }
+  a { color: var(--accent); }
+  .box { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 16px 20px; margin: 1.6em 0; border-radius: 0 6px 6px 0; }
+  .box.warn { background: var(--warn-soft); border-left-color: var(--warn); }
+  .box h3 { margin-top: 0; font-family: system-ui, sans-serif; font-size: 1rem; text-transform: uppercase; letter-spacing: .04em; }
+  .box p:last-child, .box ul:last-child { margin-bottom: 0; }
+  ul, ol { padding-left: 1.3em; margin: 0 0 1.1em; }
+  li { margin-bottom: .4em; }
+  table { width: 100%; border-collapse: collapse; margin: 1.4em 0; font-family: system-ui, sans-serif; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f0f2f4; font-weight: 600; }
+  caption { text-align: left; font-size: 13px; color: var(--muted); padding-bottom: 6px; caption-side: bottom; padding-top: 8px; }
+  .table-scroll { overflow-x: auto; }
+  .stat-row { display: flex; gap: 12px; flex-wrap: wrap; margin: 1.4em 0; font-family: system-ui, sans-serif; }
+  .stat { flex: 1 1 150px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 14px; text-align: center; }
+  .stat b { display: block; font-size: 1.6rem; color: var(--accent); }
+  .stat span { font-size: 13px; color: var(--muted); }
+  .toc { font-family: system-ui, sans-serif; font-size: 15px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 14px 22px; margin-bottom: 2em; }
+  .toc ol { margin: .4em 0 0; }
+  .toc li { margin-bottom: .2em; }
+  .sources { font-family: system-ui, sans-serif; font-size: 14px; color: var(--muted); }
+  .sources li { word-break: break-word; }
+  footer { margin-top: 3em; padding-top: 1.2em; border-top: 1px solid var(--line); font-size: .92rem; color: var(--muted); }
+  @media (max-width: 520px) { body { font-size: 17px; } h1 { font-size: 1.7rem; } }
+  @media print { body { background: #fff; } .wrap { padding: 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">Explainer &middot; Digital Finance</p>
+  <h1>Money Lending in Southeast Asia: Who Is Banked, Who Is Not, and Who Is Watching?</h1>
+  <p class="subtitle">A curious mathematician's guide to unbanked and underbanked adults, digital lending, and how different countries regulate the business of lending money.</p>
+  <p class="byline">By Dr Kristina Sinaga &middot; Approx. 15 minute read</p>
+</header>
+
+<div class="box">
+  <h3>Key takeaways</h3>
+  <ul>
+    <li>Roughly 70% of adults in Southeast Asia are estimated to be unbanked or underbanked. Only around 30% have what this article calls "full banking access".</li>
+    <li>Digital lending in ASEAN is projected to grow from about US$70 billion in 2024 to roughly US$200 billion by 2030.</li>
+    <li>Lending money is not illegal in itself. What matters is whether the lender is licensed and supervised under the right framework.</li>
+    <li>A regulator such as the UK's FCA or Indonesia's OJK is not a bank. Its job is to authorise and supervise, not to lend.</li>
+    <li>Easy credit is only helpful when borrowers can afford to repay it. Responsible lending matters as much as access.</li>
+  </ul>
+</div>
+
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#intro">How this started</a></li>
+    <li><a href="#why">Why digital lending matters</a></li>
+    <li><a href="#terms">Unbanked vs underbanked</a></li>
+    <li><a href="#sea">The numbers in Southeast Asia</a></li>
+    <li><a href="#lending">What is money lending?</a></li>
+    <li><a href="#regulation">Who regulates it? UK, Hong Kong and Indonesia</a></li>
+    <li><a href="#market">The Southeast Asian digital lending market</a></li>
+    <li><a href="#risk">The other side: household debt and illegal lending</a></li>
+    <li><a href="#checklist">How to check a lender in Indonesia</a></li>
+    <li><a href="#lessons">What I learned</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ol>
+</nav>
+
+<h2 id="intro">1. How this started</h2>
+
+<p>This article began, as many of my research projects do, with an algorithm. Meta's feed introduced me to the topic of money lending, and a few clicks later I was reading about licensing regimes, banking access and digital credit markets across Asia and Europe. I am a mathematician by training, with a PhD and postdoctoral research experience on two continents, so money lending is well outside my usual field. Consider this an enthusiastic outsider's introduction, not an expert's verdict.</p>
+
+<p>The topic also happens to be in the news. Reports from <a href="https://www.channelnewsasia.com/singapore/singaporeans-bali-unlicensed-moneylending-loans-deported-6623041">CNA</a> and <a href="https://www.cnnindonesia.com/nasional/20261027071148-12-1419947/17-warga-malaysia-singapura-bikin-markas-pinjol-ilegal-di-vila-bali">CNN Indonesia</a> describe how two Singaporeans and 15 Malaysians were linked to an alleged illegal online-lending operation run from a villa in Bali. The reports also mention roughly 1,500 lending entities connected to Indonesia. That number made me ask a practical question: how can an ordinary person tell a legitimate lender from an illegitimate one?</p>
+
+<p>To answer it, we first need to understand who is being served by lending, who is being left out, and who sets the rules.</p>
+
+<h2 id="why">2. Why digital lending matters</h2>
+
+<p>Digital lending has become one of the main revenue drivers of digital financial services in Asia. One industry-sponsored report projects that lending in the ASEAN region will grow from about US$70 billion in 2024 to around US$200 billion by 2030, nearly a threefold increase in six years (<a href="https://www.nationalgeographic.com/culture/article/paid-content-how-tech-is-empowering-southeast-asias-financially-underserved">source</a>). Note that this source is sponsored content, so it is best read as an industry projection and not an independent forecast.</p>
+
+<p>Much of this growth is driven by a genuine need. More than 70% of adults in Southeast Asia are estimated to be unbanked or underbanked (see also the <a href="https://www.temasek.com.sg/content/dam/temasek-corporate/news-and-views/resources/reports/future-of-southeast-asia-digital-financial-services.pdf">Temasek report</a>). In some countries the share is higher still: the sources I reviewed put Indonesia at roughly 77%, about one percentage point below the Philippines and two below Vietnam. Lenders increasingly use <em>alternative data</em>, such as mobile phone usage and e-commerce history, instead of traditional credit bureau files, to assess people who have no formal credit record.</p>
+
+<h2 id="terms">3. Unbanked vs underbanked</h2>
+
+<p>These two terms are often used interchangeably, but they describe different situations. The definitions below follow the US Federal Deposit Insurance Corporation (FDIC), and <a href="https://www.britannica.com/money/unbanked-and-underbanked">Britannica</a> offers a similar summary.</p>
+
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Group</th><th>What it means</th><th>Typical behaviour</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Unbanked</strong></td><td>No current or savings account with a regulated bank.</td><td>Relies mainly on cash and keeps assets in physical, offline forms.</td></tr>
+    <tr><td><strong>Underbanked</strong></td><td>Has an account, but struggles to access enough financial support, such as credit, loans or other products.</td><td>Often turns to alternative services such as payday loans, cheque cashing or money-transfer services, which can be expensive.</td></tr>
+    <tr><td><strong>Fully banked</strong></td><td>Has an account and can access the wider range of products, such as credit and loans.</td><td>Uses mainstream financial services.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h3>An airline analogy</h3>
+<p>I like to picture the financial system as an aircraft. Fully banked adults are the VIP passengers with every service available. The underbanked are on economy tickets: they are on board, but with limited access to the better services. The unbanked have no ticket at all.</p>
+
+<p>The distinction can be personal. A few years ago, when I was between jobs and short of funds, I held a bank account but could not access certain features such as a credit card. I needed one only to pay for accommodation booking as part of a visa application. By the definitions above I was, in a small way, underbanked. Owning an account and having access to the products you need are two different things.</p>
+
+<h2 id="sea">4. The numbers in Southeast Asia</h2>
+
+<p>Global data from the World Bank's Global Findex database shows that account ownership across developing Asia has grown considerably over the past decade. Millions of people can now receive wages or pay bills digitally. Access to <em>credit</em> has lagged behind: borrowing a few hundred dollars for a medical bill or to restock a shop is still difficult for many.</p>
+
+<h3>A back-of-the-envelope calculation</h3>
+
+<p>My curiosity about the "70%" figure led me to try to break it into its parts. The inputs come from different sources and years, so please treat the result as an illustration, not a measurement.</p>
+
+<div class="stat-row">
+  <div class="stat"><b>~490 M</b><span>adults in Southeast Asia (estimate, from a total population of about 680 M in 2021)</span></div>
+  <div class="stat"><b>~343 M</b><span>unbanked or underbanked (70% of 490 M)</span></div>
+  <div class="stat"><b>~147 M</b><span>fully banked (the remaining 30%)</span></div>
+</div>
+
+<p>Several sources I came across also state that more than 290 million adults in the region are unbanked. If both figures are right, the underbanked population would be about 343 &minus; 290 = 53 million, which would mean the unbanked greatly outnumber the underbanked. That surprised me, because I had assumed the opposite.</p>
+
+<div class="box warn">
+  <h3>A caution on these figures</h3>
+  <p>The "290 million" figure may describe a different group, for example all <em>underserved</em> adults rather than only the unbanked, or may come from a different year or definition. Other sources put regional account ownership higher than this calculation implies. Before relying on the split between unbanked and underbanked, check the original source for the definition, year and country coverage. The overall "roughly 70% unbanked or underbanked" figure is the sturdier number.</p>
+</div>
+
+<h3>A European comparison</h3>
+<p>For scale, I looked at Europe. Using 2021 Global Findex data, about 3.6% of Europe's adults were unbanked. Europe had a population of roughly 749 million in 2021, with around 483 million adults, which is a similar order of magnitude to Southeast Asia's population of about 680 million. Southeast Asia's unbanked and underbanked groups are therefore proportionally very large, which makes it an attractive market for lenders, including unregulated and illicit ones.</p>
+
+<h2 id="lending">5. What is money lending?</h2>
+
+<p>Money lending is the business of providing money to someone who needs it, on the expectation that it will be repaid, usually with interest. For example, a person who wants to open a small shop but lacks savings might borrow from a lender and agree to repay the amount over an agreed period.</p>
+
+<p>Not every lender works the same way. The main types are:</p>
+<ul>
+  <li><strong>Banks:</strong> traditional, deposit-taking institutions.</li>
+  <li><strong>Non-bank financial companies:</strong> lenders such as finance companies and specialist credit providers that do not take deposits like banks.</li>
+  <li><strong>Online lending platforms:</strong> digital-first lenders that handle applications, assessment and disbursement through an app or website.</li>
+  <li><strong>Private moneylenders:</strong> individuals or firms lending their own funds, often licensed separately in some jurisdictions.</li>
+  <li><strong>Peer-to-peer (P2P) platforms:</strong> online marketplaces connecting people or businesses who need funds with individuals or institutions willing to provide them.</li>
+</ul>
+
+<p>P2P lending works like a digital meeting place. The platform facilitates the transaction, but the precise legal responsibilities of the platform, the lender and the borrower depend on the country and its rules.</p>
+
+<p>The key point is that <strong>lending is not automatically illegal</strong>. It splits broadly into <em>licensed</em> (and supervised) and <em>unlicensed</em> activity. The legal question is whether the business operates within the relevant framework, not whether it lends.</p>
+
+<h2 id="regulation">6. Who regulates money lending?</h2>
+
+<p>Financial regulation is not always the job of a bank, and holding a licence does not automatically mean a central bank supervises you. Many countries use a dedicated financial regulator, and some also have separate licensing for moneylenders. As a mathematician, I find it helpful to think of regulation as a set of conditions: a business is "in good order" only when the right combination of conditions is satisfied, and different countries combine the conditions differently. Looking at how a country does this tells you a lot about how mature its framework is.</p>
+
+<h3>The United Kingdom</h3>
+<p>The main regulator for consumer credit is the <strong>Financial Conduct Authority (FCA)</strong>. Firms offering regulated consumer-credit services generally need appropriate FCA authorisation. The FCA also oversees how authorised firms treat customers, including affordability checks and responsible-lending rules. Certain high-cost, short-term credit products face extra restrictions, such as caps on interest and fees.</p>
+
+<p>The market is large. Figures I came across put UK consumer credit at roughly &pound;254.8 billion in May 2026, with mortgage lending at about &pound;1.47 trillion. Non-bank lenders such as Lendable, Abundance Investment and Kuflink are also growing, although they do not all follow the same lending model or hold the same permissions. Consumer lending, business lending and corporate financing can fall under different legal arrangements.</p>
+
+<p>Even so, regulation does not eliminate illegal lending. One estimate I saw suggested around 1.08 million people in England may be affected by illegal money lending.</p>
+
+<h3>Hong Kong</h3>
+<p>Hong Kong regulates moneylenders through the <strong>Money Lenders Ordinance (Cap. 163)</strong>. Businesses wishing to operate as moneylenders generally need a licence granted through the Licensing Court, with the Commissioner of Police involved in the process. Operating without the required licence is a criminal offence. By late 2024, the city reportedly had about 2,124 licensed moneylenders.</p>
+
+<p>The important lesson is that a licensed moneylender is not a bank. Different financial activities carry different regulatory requirements.</p>
+
+<h3>Indonesia</h3>
+<p>Indonesia's regulator is the <strong>Otoritas Jasa Keuangan (OJK)</strong>, the Financial Services Authority. It became fully operational in 2013 and took over banking supervision from Bank Indonesia. It supervises banking, capital markets and non-bank financial institutions, including licensed fintech lending providers commonly known as P2P lenders. Like the FCA, the OJK is a regulator and not a bank.</p>
+
+<div class="box warn">
+  <h3>"Supervised by OJK" is not the same as "licensed by OJK"</h3>
+  <p>Advertisements often claim a lender is "monitored" or "supervised" by the OJK. That wording alone is not proof of legitimacy. The question that matters is whether the specific company is registered or licensed in the right regulatory category and complies with the applicable rules. There is a real difference between <em>claiming</em> to be supervised and actually <em>being authorised</em> to operate.</p>
+</div>
+
+<h3>Side-by-side summary</h3>
+<div class="table-scroll">
+<table>
+  <thead>
+    <tr><th>Jurisdiction</th><th>Main authority</th><th>Approach</th><th>Illegal lending</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>United Kingdom</td><td>Financial Conduct Authority (FCA)</td><td>Authorisation for regulated consumer credit, with conduct rules and caps on some high-cost products.</td><td>Still a problem; one estimate suggests around 1.08 million people in England affected.</td></tr>
+    <tr><td>Hong Kong</td><td>Licensing Court, with the Commissioner of Police involved under the Money Lenders Ordinance</td><td>Dedicated licensing for moneylenders; roughly 2,124 licensees reported in late 2024.</td><td>Operating unlicensed is a criminal offence.</td></tr>
+    <tr><td>Indonesia</td><td>Otoritas Jasa Keuangan (OJK)</td><td>Licensing and supervision of financial services, including fintech P2P lending.</td><td>Illegal online lenders remain a public concern; see the Bali reports above.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="market">7. The Southeast Asian digital lending market</h2>
+
+<div class="stat-row">
+  <div class="stat"><b>~$90 B</b><span>estimated regional digital lending loan book, 2025</span></div>
+  <div class="stat"><b>$19.8 B</b><span>digital consumer credit, first half of 2025</span></div>
+  <div class="stat"><b>$8.6 B</b><span>Indonesia, outstanding digital loans</span></div>
+</div>
+
+<p>Behind Indonesia's roughly US$8.6 billion in outstanding digital loans come the Philippines at about US$4.3 billion and Thailand at about US$2.9 billion. These are market estimates and definitions differ between studies.</p>
+
+<h3>Why is the market growing?</h3>
+<ol>
+  <li><strong>Access to finance.</strong> Millions of individuals and small businesses need funding but may not meet the criteria for conventional bank loans.</li>
+  <li><strong>Technology.</strong> Smartphones, digital wallets and online platforms make it cheap and fast for lenders to reach borrowers.</li>
+  <li><strong>The financing gap.</strong> Estimates suggest unmet demand of around US$100 billion for personal loans and US$300 billion for small and medium-sized enterprises (SMEs) in the region.</li>
+</ol>
+
+<h3>Who are the major players?</h3>
+<ul>
+  <li><strong>Monee</strong>, the financial-services arm of Sea Group, a technology company founded in Singapore in 2009.</li>
+  <li><strong>GrabFin</strong>, offering financial services within the Grab ecosystem; Grab is also headquartered in Singapore.</li>
+  <li><strong>GCash and Maya</strong> in the Philippines, which combine digital financial services with lending-related offerings.</li>
+</ul>
+
+<p>One estimate credits Monee with roughly 45% of a particular Southeast Asian digital consumer-credit market. That is a share of a defined <em>market</em>, not of the region's adult population, and such estimates change depending on how the market is defined.</p>
+
+<p>E-commerce platforms such as TikTok Shop are another development to watch. Transaction histories and similar data can help lenders assess borrowers who have no traditional credit record. That is useful for access, but it also raises questions about data privacy and how much of our digital behaviour should count when we apply for credit.</p>
+
+<h2 id="risk">8. The other side: household debt and illegal lending</h2>
+
+<p>Easier access to credit is not automatically good news. The figures below show household debt as a share of GDP in three Southeast Asian countries, from research I reviewed.</p>
+
+<div class="table-scroll">
+<table>
+  <thead><tr><th>Country</th><th>Household debt-to-GDP (approx.)</th></tr></thead>
+  <tbody>
+    <tr><td>Cambodia</td><td>134.5%</td></tr>
+    <tr><td>Thailand</td><td>86.8%</td></tr>
+    <tr><td>Malaysia</td><td>84.3%</td></tr>
+  </tbody>
+  <caption>Definitions and reporting periods differ by country and source; compare with care.</caption>
+</table>
+</div>
+
+<p><strong>What does this mean?</strong> Household debt is the total owed by households, mostly mortgages and consumer credit. The ratio compares it with the country's annual economic output. Imagine a country as one large family whose annual income is its GDP. A ratio of 134.5% means the family owes about US$134.50 for every US$100 it earns in a year. That does not mean it must repay everything at once, but it shows how heavy the debt load is relative to income.</p>
+
+<p>The deeper point is that borrowing is not always linked to investment or business growth. Some households borrow simply to cover everyday expenses. A lending platform may report a low non-performing loan (NPL) ratio, yet that does not tell us how stretched individual borrowers are. Credit helps only when people can genuinely afford to repay it.</p>
+
+<h2 id="checklist">9. How to check a lender in Indonesia</h2>
+
+<p>I am not a legal or financial professional, so please treat this as general awareness and confirm details with the OJK's official channels. The principles below are widely recommended by regulators and consumer-protection groups.</p>
+
+<div class="box">
+  <h3>Before you borrow</h3>
+  <ul>
+    <li><strong>Verify the licence yourself.</strong> Check the company's name against the official list of licensed fintech lenders published by the OJK. Do not rely on a claim in an advertisement.</li>
+    <li><strong>Check the exact name.</strong> Illegal apps sometimes copy or slightly alter the names of legitimate ones.</li>
+    <li><strong>Read the total cost.</strong> Look for interest, admin fees and penalties, and ask for the full repayment amount and schedule in writing.</li>
+    <li><strong>Be wary of broad app permissions.</strong> An app that demands access to your contacts, photos or other unrelated data is a warning sign.</li>
+    <li><strong>Beware of pressure.</strong> Aggressive urgency, unsolicited offers by message or door-to-door flyers deserve extra suspicion.</li>
+    <li><strong>Borrow only what you can repay.</strong> Check your budget first, and avoid taking a new loan to pay off an old one.</li>
+  </ul>
+</div>
+
+<p>If you suspect a lender is illegal, report it through the OJK's official consumer channels instead of engaging further with the app or its collectors.</p>
+
+<h2 id="lessons">10. What I learned</h2>
+
+<ol>
+  <li><strong>Money lending is not automatically illegal.</strong> It is lawful when the lender meets licensing and regulatory requirements.</li>
+  <li><strong>A licensed lender is not necessarily a bank.</strong> Non-bank institutions and digital platforms operate under their own frameworks.</li>
+  <li><strong>Regulators are not banks.</strong> The FCA and the OJK authorise and supervise; they do not lend.</li>
+  <li><strong>P2P lending differs from traditional lending.</strong> A platform connects borrowers and lenders, though business models vary.</li>
+  <li><strong>Digital lending is growing quickly in Asia.</strong> Technology widens access and also introduces new risks.</li>
+  <li><strong>Regulation does not remove every problem.</strong> Illegal and irresponsible lending exist even where systems are well established.</li>
+</ol>
+
+<p>The idea underneath it all is simple: someone has money, someone else needs it, and they make an agreement. Add institutions, licences, regulators, interest rates, digital platforms and credit scoring, and it becomes an elaborate system. Perhaps humans have a talent for making simple things complicated. If I take one thing from this journey, it is that just because borrowing is easy does not mean it is always wise.</p>
+
+<h3>Questions I would like to explore next</h3>
+<ul>
+  <li>How do the unbanked and underbanked split differ country by country within ASEAN, using one consistent definition?</li>
+  <li>How effective are licence checks and takedowns of illegal lending apps in practice?</li>
+  <li>How do alternative-data credit scores perform for borrowers with no formal credit history?</li>
+</ul>
+
+<h2 id="sources">Sources and further reading</h2>
+<ul class="sources">
+  <li><a href="https://www.channelnewsasia.com/singapore/singaporeans-bali-unlicensed-moneylending-loans-deported-6623041">Channel NewsAsia: Singaporeans, Bali, unlicensed moneylending</a></li>
+  <li><a href="https://www.cnnindonesia.com/nasional/20261027071148-12-1419947/17-warga-malaysia-singapura-bikin-markas-pinjol-ilegal-di-vila-bali">CNN Indonesia: illegal online-lending headquarters in a Bali villa</a></li>
+  <li><a href="https://www.nationalgeographic.com/culture/article/paid-content-how-tech-is-empowering-southeast-asias-financially-underserved">National Geographic (paid content): how tech is empowering Southeast Asia's financially underserved</a></li>
+  <li><a href="https://www.temasek.com.sg/content/dam/temasek-corporate/news-and-views/resources/reports/future-of-southeast-asia-digital-financial-services.pdf">Temasek: Future of Southeast Asia digital financial services (PDF)</a></li>
+  <li><a href="https://www.britannica.com/money/unbanked-and-underbanked">Britannica: Unbanked and underbanked</a></li>
+  <li><a href="https://www.nobubank.com/en/about-nobu-bank/blog-posts/apa-itu-ojk-dan-bagaimana-perannya-dalam-kehidupan-sehari-hari/">Nobu Bank: What is the OJK and what is its role?</a></li>
+  <li><a href="https://ec.europa.eu/eurostat/web/interactive-publications/demography-2024">Eurostat: Demography of Europe, 2024</a></li>
+  <li><a href="https://www.populationpyramid.net/europe/2021/">PopulationPyramid: Europe 2021</a> and <a href="https://www.populationpyramid.net/asia/2021/">Asia 2021</a></li>
+  <li><a href="https://wpds.prb.org/">Population Reference Bureau: World Population Data Sheet</a></li>
+  <li><a href="https://www.statista.com/statistics/713809/asean-forecast-aging-population/">Statista: ASEAN population forecast</a></li>
+</ul>
+
+<footer>
+  <p><strong>Disclaimer.</strong> I am a mathematician with a lot of curiosity, not a financial expert, lawyer or regulatory specialist. This article is an introduction based on publicly available material and not professional financial or legal advice. Figures come from third-party sources and may differ by year and definition. If you work in this industry, corrections are very welcome. I am still learning.</p>
+</footer>
+
+</div>
+</body>
+</html>
