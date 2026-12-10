@@ -40,6 +40,20 @@
   <ol> 
     <li>
       <span class="post-icon" aria-hidden="true">🎪</span>
+      <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/10122026_Pinjaman-Uang-Asia-Tenggara-ID.html"> Pinjaman Uang di Asia Tenggara: Siapa yang Punya Akses Perbankan, Siapa yang Tidak, dan Siapa yang Mengawasi?
+</a>
+      <span class="badge new">NEW: December 10th Edition (Versi Bahasa Indonesia)</span>
+      <p class="excerpt"> Panduan seorang matematikawan yang penasaran tentang orang dewasa yang belum terjangkau (unbanked) dan kurang terlayani (underbanked) oleh bank, pinjaman digital, dan cara berbagai negara mengatur bisnis pinjam-meminjam uang.
+
+    <li>
+      <span class="post-icon" aria-hidden="true">🎪</span>
+      <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/10122026_Money-Lending-Southeast-Asia.html"> Money Lending in Southeast Asia: Who Is Banked, Who Is Not, and Who Is Watching?
+</a>
+      <span class="badge new">NEW: December 10th Edition (English version)</span>
+      <p class="excerpt"> A curious mathematician's guide to unbanked and underbanked adults, digital lending, and how different countries regulate the business of lending money.
+
+    <li>
+      <span class="post-icon" aria-hidden="true">🎪</span>
       <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/06122026_mars_seasons.html"> Yes, Mars Has Four Seasons
 </a>
       <span class="badge new">NEW: December 6th Edition</span>
