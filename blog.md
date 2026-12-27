@@ -58,22 +58,7 @@
       <span class="badge new">NEW: December 6th Edition</span>
       <p class="excerpt"> I used to picture Mars as a fiery planet, basically the universe's giant barbecue grill. Turns out, reality is much colder, longer, and far more fascinating than I expected. Just a quick disclaimer: no space agency officially sponsors this blog, and I'm certainly not a NASA scientist. I'm simply a curious human with an internet connection and too much free time. So, if you're willing to risk a little brain activity, come explore with me! Oh, and AI helped write this blog too, because apparently even my curiosity needs a co-worker.
 
-    <li>
-      <span class="post-icon" aria-hidden="true">🎪</span>
-      <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/04122026_Five_Flavours_of_Rock_A_Beginners_Guide.html"> Five Flavours of Rock
-</a>
-      <span class="badge new">NEW: December 4th Edition</span>
-      <p class="excerpt"> Alternative rock, alternative metal, ska punk, electronic rock and nu metal: five genres, five personalities, and one wonderfully noisy family.
-
-    <li>
-      <span class="post-icon" aria-hidden="true">🎪</span>
-      <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/01122026_telepathy_brainchips_curioshumanmind.html"> Telepathy, Brain Chips and the Curious Human Mind 🧠
-</a>
-      <span class="badge new">NEW: December 1st Edition</span>
-      <p class="excerpt"> This is a thoughtful blog about whether humanity is finally on the verge of achieving direct brain-to-machine communication. 
-
-
-<!-- Floating Emojis (improved animation) -->
+    <!-- Floating Emojis (improved animation) -->
 
 <div class="float-emoji" style="left: 10%; animation-delay: 0s;">👽</div>
 <div class="float-emoji" style="left: 25%; animation-delay: 2s;">👽</div>
