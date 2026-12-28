@@ -40,6 +40,12 @@
   <ol> 
     <li>
       <span class="post-icon" aria-hidden="true">🎪</span>
+      <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/28122026_Astronaut_Eyes_in_space.html"> Why Astronauts Eyes Can Appear Small in Space
+</a>
+      <span class="badge new">NEW: December 28th Edition</span>
+      <p class="excerpt"> I cite resources selectively, reading what interests me, and use AI to clarify topics. As a mathematician driven by curiosity, I share findings, correct or otherwise, at your own risk. Critique is welcome.
+    <li>
+      <span class="post-icon" aria-hidden="true">🎪</span>
       <a class="post-link" href="https://kristina01-hash.github.io/clown-network/chronicles/27122026_ART_Study_Guide.html"> Assisted Reproductive Technologies (ART): A Study Guide
 </a>
       <span class="badge new">NEW: December 27th Edition</span>
